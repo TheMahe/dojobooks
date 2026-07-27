@@ -3,7 +3,7 @@
 // license is clearly free (public domain / CC0 / CC BY / CC BY-SA). Images are
 // stored locally under public/authors/ and credited in prisma/authorimages.json
 // (lib/authors.ts renders the attribution). Authors without a clearly-licensed
-// image keep the branded placeholder and appear in metadata-needed.md.
+// image keep the branded placeholder and appear in docs/metadata-needed.md.
 // Run with: npx tsx scripts/fetch-author-images.ts   (needs internet)
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 

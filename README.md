@@ -4,8 +4,14 @@
 read community reviews, and watch the matching ChessDojo review before you commit
 your training time.
 
-Built with **Next.js (App Router) · TypeScript · Tailwind CSS · Prisma · SQLite**.
-Runs entirely locally — no MongoDB, no external services.
+Built with **Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · Prisma 7 · SQLite**.
+
+Local development needs no external database — SQLite runs from a file in the repo, and
+all book, video and cover data is committed static data that is never fetched at runtime.
+Browsing is fully anonymous; **Discord OAuth is the one external dependency**, and it is
+only needed to sign in and leave a review. Production runs the same application as a
+standalone Next.js server with SQLite on a persistent volume — see
+[Production deployment](#production-deployment).
 
 ---
 
@@ -20,6 +26,7 @@ npm run dev            # http://localhost:3000
 ```
 
 > Already set up? Just `npm run dev`. To wipe and reload data, run `npm run db:reset`.
+> `npm run build` compiles and typechecks; `npm run lint` is a separate step.
 > Browsing works without any login; **leaving a review requires signing in with Discord.**
 > Optional sample reviews are local-demo data only: set `SEED_DEMO_REVIEWS=1` before seeding.
 
@@ -54,8 +61,12 @@ Copy `.env.example` to `.env` and fill in:
 | `AUTH_DISCORD_SECRET` | Discord application **Client Secret**.                            |
 | `NEXTAUTH_URL`        | `http://localhost:3000` for local development.                    |
 | `DATABASE_URL`        | `file:./dev.db` (SQLite — already set).                           |
+| `SITE_URL`            | Public origin used for canonical URLs, sitemap and share links.   |
+| `LEGAL_CONTACT_EMAIL` | Contact shown on the legal pages. Required in production.         |
+| `SEED_DEMO_REVIEWS`   | `1` seeds local sample reviews. Must stay `0` in production.       |
 
-Never commit real secrets — `.env` is gitignored; only `.env.example` is tracked.
+Never commit real secrets — every `.env*` file is gitignored except the two tracked
+templates, `.env.example` (local) and `.env.production.example` (production).
 
 ### 3. Run it
 
@@ -72,7 +83,13 @@ the navbar (or on a book page). The first login auto-creates your `User` + `Acco
 | `/library`      | **Main browse page** — search, category + rating + difficulty filters, a "Has Dojo Video" toggle, sorting, and the full responsive grid of real covers. |
 | `/books/[slug]` | **Book detail** — product-style page with cover, metadata, the **ChessDojo Review** block, share buttons, community reviews, and a review form. |
 | `/program-books` | **ChessDojo Program Books** — every book assigned in the ChessDojo training program, with search, program rating-range filters (0-300 → 2400+), and training-area filters. |
+| `/authors`      | **Browse by author** (+ `/authors/[slug]` shelf). Authors are derived from book rows at render time — there is no Author table. |
+| `/publishers`   | **Browse by publisher** (+ `/publishers/[slug]` shelf). Also derived; unverified publishers fall into an "Unknown" bucket shown last. |
+| `/videos`       | **ChessDojo review videos** — the 53 books with an attached review, plus a "More from the playlist" section for the 8 non-single-book videos. |
+| `/ratings`      | **Program rating ranges** (0-300 → 2400+) grouped by training area, read straight from `prisma/programAssignments.ts`. |
 | `/faq`          | **FAQ** — a ChessDojo guide to the library, finding books, reviews, and training, in collapsible sections, with a community CTA. |
+| `/affiliate-disclosure`, `/privacy`, `/terms` | Legal pages. They render `LEGAL_CONTACT_EMAIL`, which is required in production. |
+| `/api/health`   | Health check — runs one Prisma query and returns `{"status":"ok"}` (503 if the database is unreachable). Used by the container healthcheck. |
 
 Every page ends with a **Join the Discord / Train at ChessDojo** community CTA
 ([`components/CommunityCTA.tsx`](components/CommunityCTA.tsx)).
@@ -90,15 +107,19 @@ button appears only when the project has a verified affiliate URL for that exact
 `rel="sponsored nofollow"`, never invented). The site clearly labels affiliate links
 and includes a public affiliate disclosure.
 Amazon search URLs and Forward Chess URLs stay internal reference data only. Reports (regenerate with
-`npx tsx scripts/generate-reports.ts`): [`all-books.md`](all-books.md) (every book +
-its affiliate status + a ready Amazon search link), [`affiliate-links-needed.md`](affiliate-links-needed.md)
-(the 9 still needing a real affiliate link), and
-[`program-books-needed-review.md`](program-books-needed-review.md).
+`npx tsx scripts/generate-reports.ts`): [`docs/all-books.md`](docs/all-books.md) (every book +
+its affiliate status + a ready Amazon search link), [`docs/affiliate-links-needed.md`](docs/affiliate-links-needed.md)
+(the 9 still needing a real affiliate link),
+[`docs/program-books-needed-review.md`](docs/program-books-needed-review.md), and
+[`docs/metadata-needed.md`](docs/metadata-needed.md) (per-book metadata gaps).
 
 The dataset holds **105 books and courses** (60 core + 45 program-only),
 **53 linked to a real ChessDojo review video**. **All 105 have a cover.** Any item
 that ever loses its cover source is hidden from the library/homepage and listed in
 [`lib/needsCoverReview.ts`](lib/needsCoverReview.ts) (currently empty).
+
+> These four report files under `docs/` are **generated** — edit the data, then re-run
+> `npx tsx scripts/generate-reports.ts` rather than editing them by hand.
 
 ## Features
 
@@ -189,20 +210,56 @@ re-seed.
 - **Next.js 16 App Router** with React Server Components.
 - **Server Action** ([`app/actions.ts`](app/actions.ts)) handles review submission with
   validation and `revalidatePath`.
-- **Prisma 7 + SQLite** via the `better-sqlite3` driver adapter. Client singleton in
-  [`lib/prisma.ts`](lib/prisma.ts); datasource URL in
-  [`prisma.config.ts`](prisma.config.ts) (`DATABASE_URL="file:./dev.db"`).
+- **Prisma 7 + SQLite** via the `better-sqlite3` **driver adapter**. Client singleton in
+  [`lib/prisma.ts`](lib/prisma.ts), which reads `DATABASE_URL` and falls back to
+  `file:./dev.db`; CLI datasource + seed command in
+  [`prisma.config.ts`](prisma.config.ts). Prisma 7 uses the `prisma-client` generator, so
+  the client is imported from `@/generated/prisma/client` — **not** `@prisma/client` — and
+  `generated/` is gitignored (recreated by `prisma generate` on `postinstall`).
 - **Tailwind CSS v4** ChessDojo theme in [`app/globals.css`](app/globals.css):
   near-black background, white text, `#F5820D` orange accent, dark-gray cards,
-  condensed display type (Anton / Oswald).
+  condensed display type (Anton / Oswald). Tailwind v4 is configured **CSS-first** via
+  `@theme` — there is no `tailwind.config.js`.
+- **Security headers** (CSP, HSTS, `X-Frame-Options`, Permissions-Policy) are set in
+  [`next.config.ts`](next.config.ts). Adding a new external image or script host means
+  updating the CSP there as well as `images.remotePatterns`.
+
+### Before you change code
+
+This project is on **Next.js 16 / React 19**, which differs from older App Router
+conventions in ways that break silently:
+
+- `params` and `searchParams` are **Promises** and must be `await`ed.
+- Most list and detail pages are `export const dynamic = "force-dynamic"` because they
+  read the database and the navbar reads the session.
+- Catalog and detail queries are cross-request cached for 5 minutes and tag-invalidated
+  after a review is written — if a data change doesn't show up, that cache is why.
+
+When an API looks unfamiliar, check the version-specific docs bundled in
+`node_modules/next/dist/docs/` rather than assuming older Next.js behaviour.
 
 ## Production deployment
 
-The production-ready container setup uses a single Node.js instance with persistent
-SQLite storage and a separate backup volume. It validates required secrets and URLs,
-applies migrations, safely synchronizes the catalog without deleting users or
-reviews, exposes `/api/health`, and starts Next.js. See
-[`DEPLOYMENT.md`](DEPLOYMENT.md) and [`.env.production.example`](.env.production.example).
+The production-ready container setup ([`Dockerfile`](Dockerfile) + [`compose.yaml`](compose.yaml))
+runs a **single Node.js instance** with persistent SQLite storage and a separate backup
+volume. Full instructions are in [`DEPLOYMENT.md`](DEPLOYMENT.md); configuration template
+in [`.env.production.example`](.env.production.example).
+
+**Where persistent data lives.** The database is a SQLite file on a mounted volume —
+`DATABASE_URL=file:/data/dojobooks.db` — read by [`lib/prisma.ts`](lib/prisma.ts), which
+falls back to the local `./dev.db` when `DATABASE_URL` is unset. Backups go to a second
+volume at `BACKUP_DIR=/backups` via `npm run db:backup`. **Both volumes must be
+persistent**: `/data` holds every user, session and review, none of which are in Git.
+
+**Startup sequence.** `npm run start:production` runs
+`check:production` → `prisma migrate deploy` → `db:seed` → `next start`. The seed
+**upserts** the curated catalog, so redeploys refresh books without touching users or
+reviews. `npm run check:production` refuses to start on a misconfigured environment —
+it requires HTTPS origins, a matching `SITE_URL`/`NEXTAUTH_URL`, an `AUTH_SECRET` of at
+least 32 characters, an absolute non-`dev.db` `DATABASE_URL`, and `SEED_DEMO_REVIEWS=0`.
+
+Because the schema is SQLite, run **one replica only**. Migrate to PostgreSQL before
+scaling horizontally.
 
 ## Project layout
 
@@ -254,6 +311,14 @@ scripts/                One-off data-prep helpers (not used at runtime)
 | `npm run db:reset`   | Drop, recreate, and re-seed the database |
 | `npm run db:seed`    | Seed data (`npx prisma db seed` works too) |
 | `npm run db:studio`  | Open Prisma Studio                       |
+| `npm run lint`       | ESLint (not run by `build`)              |
+| `npm run db:backup`  | Timestamped SQLite backup into `BACKUP_DIR` |
+| `npm run check:production` | Validate production env vars before boot |
+| `npm run start:production` | Check env → migrate → seed → start (container entrypoint) |
+
+One-off data-prep scripts in `scripts/` are **not used at runtime**; they regenerate the
+committed static data (covers, video metadata, author images, reports). See
+[`DOJOBOOKS_HANDOFF.md`](DOJOBOOKS_HANDOFF.md) §13 for the order to run them in.
 
 ---
 

@@ -132,7 +132,7 @@ function groupPredicates(
         ? () => true
         : (b) => Boolean(b.affiliateUrl) === state.amazon,
     // Books without a publication year can't match an active year filter —
-    // missing metadata is never treated as a match (see metadata-needed.md).
+    // missing metadata is never treated as a match (see docs/metadata-needed.md).
     year:
       state.yearMin === undefined && state.yearMax === undefined
         ? () => true

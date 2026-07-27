@@ -26,7 +26,7 @@ export function splitAuthors(author: string): string[] {
 // scripts/fetch-author-images.ts ONLY from Wikipedia/Wikimedia Commons with a
 // clearly free license (PD / CC0 / CC BY / CC BY-SA) — never hotlinked, never
 // guessed. Authors without one render a deterministic illustrated avatar and are
-// listed in metadata-needed.md.
+// listed in docs/metadata-needed.md.
 export type AuthorImageCredit = {
   file: string;
   license: string;
@@ -43,7 +43,7 @@ export const AUTHOR_IMAGE_CREDITS: Record<string, AuthorImageCredit> =
   authorImageData.images;
 
 // Attempted but rejected (no article, no lead image, or unclear license) —
-// surfaced in metadata-needed.md so a human can source these properly.
+// surfaced in docs/metadata-needed.md so a human can source these properly.
 export const AUTHOR_IMAGE_REJECTED: Record<string, string> =
   authorImageData.rejected;
 

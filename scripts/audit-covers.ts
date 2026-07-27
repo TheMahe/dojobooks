@@ -1,6 +1,6 @@
 // Probes every cover URL in prisma/bookmeta.json for availability and pixel
 // dimensions, and writes prisma/coveraudit.json. generate-reports.ts folds the
-// results into metadata-needed.md (cover-quality section).
+// results into docs/metadata-needed.md (cover-quality section).
 // Run with: npx tsx scripts/audit-covers.ts   (needs internet)
 import { writeFileSync } from "node:fs";
 import { imageSize } from "./imageSize";

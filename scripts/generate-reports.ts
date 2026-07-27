@@ -1,8 +1,8 @@
 // Generates affiliate-links-needed.md, program-books-needed-review.md,
-// all-books.md, and metadata-needed.md at the repo root from the same static
+// all-books.md, and metadata-needed.md under docs/ from the same static
 // data the seed uses.
 // Run with: npx tsx scripts/generate-reports.ts
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { books as coreBooks, manualAffiliate, manualMeta, slugify } from "../prisma/booksData";
 import { programBooks } from "../prisma/programBooksData";
 import { programAssignments } from "../prisma/programAssignments";
@@ -20,6 +20,9 @@ type CoverAudit = {
   height: number | null;
   note?: string;
 };
+const docsDir = new URL("../docs/", import.meta.url);
+mkdirSync(docsDir, { recursive: true });
+
 const coveraudit = coverauditJson as CoverAudit[];
 const LOW_RES_WIDTH = 300;
 
@@ -47,7 +50,7 @@ const all = [...coreBooks, ...programBooks].map((b) => {
   };
 });
 
-// ── affiliate-links-needed.md ────────────────────────────────────────────────
+// ── docs/affiliate-links-needed.md ────────────────────────────────────────────────
 const missing = all.filter((b) => !b.affiliateUrl);
 const affLines: string[] = [
   "# Affiliate links needed",
@@ -70,11 +73,11 @@ for (const b of missing.sort((a, z) => a.title.localeCompare(z.title))) {
   affLines.push(`| ${b.title} | ${b.author} | ${video} | ${status} |`);
 }
 writeFileSync(
-  new URL("../affiliate-links-needed.md", import.meta.url),
+  new URL("../docs/affiliate-links-needed.md", import.meta.url),
   affLines.join("\n") + "\n"
 );
 
-// ── program-books-needed-review.md ───────────────────────────────────────────
+// ── docs/program-books-needed-review.md ───────────────────────────────────────────
 const progLines: string[] = [
   "# Program books — manual review needed",
   "",
@@ -104,11 +107,11 @@ progLines.push(
   "- Descriptions for newly added program books are original but brief — expand the marquee ones over time."
 );
 writeFileSync(
-  new URL("../program-books-needed-review.md", import.meta.url),
+  new URL("../docs/program-books-needed-review.md", import.meta.url),
   progLines.join("\n") + "\n"
 );
 
-// ── all-books.md ─────────────────────────────────────────────────────────────
+// ── docs/all-books.md ─────────────────────────────────────────────────────────────
 // Full list of every book on the site, to help source affiliate links.
 const amazonSearch = (title: string, author: string) =>
   `https://www.amazon.com/s?k=${encodeURIComponent(`${title} ${author} chess book`)}`;
@@ -135,11 +138,11 @@ sorted.forEach((b, i) => {
   );
 });
 writeFileSync(
-  new URL("../all-books.md", import.meta.url),
+  new URL("../docs/all-books.md", import.meta.url),
   allLines.join("\n") + "\n"
 );
 
-// ── metadata-needed.md ───────────────────────────────────────────────────────
+// ── docs/metadata-needed.md ───────────────────────────────────────────────────────
 // Per-book metadata gaps. "Dojo video" and "Program" are informational — not
 // every book gets a review video or a program assignment.
 const authorImageMissing = (author: string) =>
@@ -250,10 +253,10 @@ for (const name of authorsWithoutImage) {
   metaLines.push(`- ${name} — ${reason}`);
 }
 writeFileSync(
-  new URL("../metadata-needed.md", import.meta.url),
+  new URL("../docs/metadata-needed.md", import.meta.url),
   metaLines.join("\n") + "\n"
 );
 
 console.log(
-  `affiliate-links-needed.md: ${missing.length} books | program-books-needed-review.md: ${flagged.length} rows | all-books.md: ${all.length} books | metadata-needed.md: ${gaps.length} rows`
+  `docs/affiliate-links-needed.md: ${missing.length} books | docs/program-books-needed-review.md: ${flagged.length} rows | docs/all-books.md: ${all.length} books | docs/metadata-needed.md: ${gaps.length} rows`
 );

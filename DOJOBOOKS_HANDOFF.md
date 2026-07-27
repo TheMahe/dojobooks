@@ -19,7 +19,7 @@ reviews. It is **not** a bookstore, not a generic SaaS app, not a "community pro
 - **SQLite** — local file `dev.db` at the repo root. `DATABASE_URL="file:./dev.db"` lives in `.env` (loaded by Next and by `prisma.config.ts` via `dotenv/config`).
 - **Auth.js / NextAuth v5** (`next-auth@5.0.0-beta.31`) + `@auth/prisma-adapter` v2, **database sessions**, Discord provider.
 - Node has global `fetch`; `tsx` runs the TS scripts.
-- `AGENTS.md` / `CLAUDE.md` in the repo say: *"This is NOT the Next.js you know — read `node_modules/next/dist/docs/` before writing code."* Heed version-specific APIs (e.g. `params`/`searchParams` are **Promises** in this Next version and must be `await`ed).
+- **This is not the Next.js most references describe.** Next 16 changed App Router conventions in ways that break silently — `params`/`searchParams` are **Promises** and must be `await`ed. When an API looks unfamiliar, read the version-specific docs bundled in `node_modules/next/dist/docs/` instead of assuming older behaviour.
 
 ---
 
@@ -29,8 +29,9 @@ reviews. It is **not** a bookstore, not a generic SaaS app, not a "community pro
 auth.ts                     NextAuth config (Discord + Prisma adapter, DB sessions, user.id in session)
 next.config.ts              (minimal)
 prisma.config.ts            Prisma 7 config: schema path, migrations, seed cmd, DATABASE_URL
-.env                        DATABASE_URL + AUTH_* (gitignored; a dev AUTH_SECRET is present)
-.env.example                template (tracked)
+.env                        DATABASE_URL + AUTH_* — gitignored, never committed; create it from .env.example
+.env.example                local template (tracked)
+.env.production.example     production template (tracked)
 
 app/
   layout.tsx                Fonts (Anton/Oswald/Inter), <Navbar/>, {children}, <Footer/>, metadata
@@ -85,7 +86,7 @@ lib/
   books.ts                  queries + matchesQuery global search + filter/sort + stats + slugify + parseList + types
   libraryParams.ts          CLIENT-SAFE /library state ↔ URL: parseLibrarySearchParams/serializeLibrarySearchParams, slug maps, sort/view constants (understands legacy params: category=Opening, strength=, video=1, program=1, sort=beginner)
   libraryFilter.ts          server-side /library engine: filterBooks (AND between groups, OR within), sortBooks, buildLibraryFacets (counts = all OTHER groups + option), librarySearchText (adds book type/year/format to the global search fields)
-  authors.ts                DERIVED author browsing: splitAuthors, getAuthors/getTopAuthors/getAuthorBySlug, AUTHOR_BIOS (short curated), AUTHOR_IMAGES (empty — placeholder avatars)
+  authors.ts                DERIVED author browsing: splitAuthors, getAuthors/getTopAuthors/getAuthorBySlug, AUTHOR_BIOS (short curated), AUTHOR_IMAGES (59/84 authors; the rest render illustrated placeholder avatars) + AUTHOR_IMAGE_CREDITS/AUTHOR_IMAGE_REJECTED
   publishers.ts             DERIVED publisher browsing: getPublishers/getTopPublishers/getPublisherBySlug, UNKNOWN_PUBLISHER bucket
   constants.ts              CATEGORIES, STRENGTH_RANGES, DIFFICULTIES, SORT_OPTIONS, CHESSDOJO_URL, DISCORD_URL, strengthOrder
   bookGuidance.ts           DERIVED study guidance, badges, book types, next-books (see §5)
@@ -107,16 +108,17 @@ scripts/ (one-off data prep, run with tsx; NOT used at runtime)
   fetch-playlist.mjs        extract ChessDojo "Book Reviews" playlist (videoId + title) — pages through InnerTube continuations (initial HTML only carries ~60 items)
   fetch-new-book-meta.ts    INCREMENTAL: covers/metadata/video-meta ONLY for slugs missing from bookmeta/videometa/localcovers, merged in (use this when adding a few books — never re-run the full regenerators, they'd clobber hand-fixed entries)
   fetch-covers.ts           resolve covers+metadata (Forward Chess → Open Library → manual) -> bookmeta.json. OL picks the LARGEST candidate scan (probes dimensions, accepts ≥400px immediately)
-  audit-covers.ts           probe every cover URL for status + pixel size -> prisma/coveraudit.json (feeds the Cover quality section of metadata-needed.md)
+  audit-covers.ts           probe every cover URL for status + pixel size -> prisma/coveraudit.json (feeds the Cover quality section of docs/metadata-needed.md)
   imageSize.ts              shared PNG/JPEG dimension parser for the two scripts above
   fetch-videometa.ts        per attached video: duration + Amazon links from description -> videometa.json
-  generate-reports.ts       writes all-books.md, affiliate-links-needed.md, program-books-needed-review.md
+  generate-reports.ts       writes docs/all-books.md, docs/affiliate-links-needed.md, docs/program-books-needed-review.md, docs/metadata-needed.md
 
 public/
   chessdojo-logo.png        official ChessDojo logo (full lockup)
   chessdojo-gi.png          gi mark only (used in UI via DojoLogo)
 
-Reports at repo root: all-books.md, affiliate-links-needed.md, program-books-needed-review.md, metadata-needed.md
+Reports in docs/ (GENERATED — never hand-edit; re-run scripts/generate-reports.ts):
+  docs/all-books.md, docs/affiliate-links-needed.md, docs/program-books-needed-review.md, docs/metadata-needed.md
 generated/prisma/           generated Prisma client (gitignored)
 ```
 
@@ -167,7 +169,7 @@ Books are **curated / static** — there is NO public "add book" flow. Content i
 in TypeScript, enriched by generated JSON, then seeded into SQLite.
 
 ```
-prisma/booksData.ts (49)  ─┐
+prisma/booksData.ts (60)  ─┐
 prisma/programBooksData.ts (45) ─┤
 prisma/programAssignments.ts ────┼─►  prisma/seed.ts  ──►  dev.db (Book rows)  ──►  lib/books.ts queries  ──►  pages
 prisma/bookmeta.json (covers) ───┤
@@ -175,7 +177,7 @@ prisma/videometa.json (video) ───┘
 ```
 
 - **Book identity = `slug` = `slugify(title)`** (defined in `booksData.ts` / `lib/books.ts`). Every data file keys off this slug, so titles must be stable. If you add a book, its slug must match across `bookmeta.json`, `programAssignments.ts`, etc.
-- **105 books total** (60 core + 45 program-only). **69** are program books, **53** have ChessDojo videos, **105/105 have covers** (all mirrored locally in `public/covers/`). Sample reviews are opt-in local-demo data (`SEED_DEMO_REVIEWS=1`); normal seeds create no sample social proof.
+- **105 books total** (60 core + 45 program-only). **69** are program books, **53** have ChessDojo videos (51 unique), **96/105 have a verified affiliate link**, **105/105 have covers** (all mirrored locally in `public/covers/`). Sample reviews are opt-in local-demo data (`SEED_DEMO_REVIEWS=1`); normal seeds create no sample social proof.
 - **Playlist status (2026-07-11):** the "Book Reviews" playlist lists 68 videos; **9 are private/deleted on YouTube** (the playlist page itself reports "9 unavailable"), so **59 are watchable**. 51 unique videos are attached to books (two videos each cover two books: the 1001-beginners/club pair and Turbo-Charge 1+2), and the remaining 8 (roundups/method talks/interviews) display in /videos "More from the playlist". 11 books were added from playlist research (Geller's Application of Chess Theory, Taimanov's I Was a Victim of Bobby Fischer, Zaitsev's Attacking the Strongpoint, Turbo-Charge 2, 1001 Advanced Club Players, Coaching Kasparov II, Vasiukov, Triple Exclam!!!, Dark Squares, The Grass Arena, Intermezzo) and 9 existing books got their review videos attached (both 1001s, Modern Ideas, Techniques of Positional Play, NY 1924, Turbo-Charge 1, The Best Move, Recognizing Your Opponent's Resources, My Great Predecessors).
 - To add/edit a book: edit `booksData.ts` (or `programBooksData.ts`), then re-run cover/video scripts if needed, then `npm run db:reset` (or `db:seed`).
 - **`manualMeta`** (in `booksData.ts`) holds publisher/pages/year for non-Forward-Chess books.
@@ -220,9 +222,9 @@ Below the grid: **Best next books** (BookCards) → **Community Reviews** (list 
   - `affiliateUrl` = a REAL affiliate link (only from that book's ChessDojo video description). Auto-extracted when the description has exactly ONE Amazon link; when it has several labeled links, the right one is hand-picked into `manualAffiliate` in `booksData.ts` (`affiliateSource: "manually-added"`).
   - `amazonUrl` (search URL) still exists in the DB/reports for sourcing links, but is **no longer a public CTA** — no search-fallback buttons anywhere (polish pass decision: not an ecommerce shop).
 - **NEVER invent/fabricate affiliate links.** Search URLs are fine (they aren't affiliate links).
-- Affiliate links are extracted by `scripts/fetch-videometa.ts` → `prisma/videometa.json`, and only when a video description has **exactly one** Amazon link (the generic `amazon.com/shop/chessdojo` storefront is excluded). Currently **17 / 94** have real affiliate links.
+- Affiliate links are extracted by `scripts/fetch-videometa.ts` → `prisma/videometa.json`, and only when a video description has **exactly one** Amazon link (the generic `amazon.com/shop/chessdojo` storefront is excluded). Currently **96 / 105** have real affiliate links.
 - Forward Chess (`forwardChessUrl`) is internal reference data only — no public Forward Chess button anywhere.
-- Reports: `all-books.md` (all 94 + status + ready search links), `affiliate-links-needed.md` (the 77 missing). Regenerate: `npx tsx scripts/generate-reports.ts`.
+- Reports: `docs/all-books.md` (all 105 + status + ready search links), `docs/affiliate-links-needed.md` (the 9 missing). Regenerate: `npx tsx scripts/generate-reports.ts`.
 - When you get a real affiliate link, add it to the book data (e.g. an override/map) with `affiliateSource: "manually-added"` and re-seed.
 
 ---
@@ -236,7 +238,7 @@ Below the grid: **Best next books** (BookCards) → **Community Reviews** (list 
 - Env vars (in `.env`): `AUTH_SECRET`, `AUTH_DISCORD_ID`, `AUTH_DISCORD_SECRET`, `NEXTAUTH_URL=http://localhost:3000`. Discord OAuth callback URL: `http://localhost:3000/api/auth/callback/discord`.
 - Type augmentation `types/next-auth.d.ts` adds `user.id` to Session.
 - **Session type augmentation** and adapter models live in the schema: `User/Account/Session/VerificationToken`.
-- Note: a dev `AUTH_SECRET` is committed in `.env` so the build runs; a real Discord app + secrets are needed to actually log in. Login flow was verified up to the OAuth redirect only (no live Discord app in dev).
+- Note: `.env` is **gitignored and has never been committed** — no secret ships in this repository. A local dev `AUTH_SECRET` must exist for `next build` / `auth()` to run, so create `.env` from `.env.example` on a fresh clone. A real Discord app + credentials are needed to actually log in; the flow was verified up to the OAuth redirect only (no live Discord app in dev).
 
 ---
 
@@ -252,42 +254,42 @@ Below the grid: **Best next books** (BookCards) → **Community Reviews** (list 
 
 ## 10. Features already implemented
 
-- Curated library of **94 books** with real covers (Forward Chess / Open Library / retailer), branded placeholder fallback.
+- Curated library of **105 books** with real covers (Forward Chess / Open Library / retailer), branded placeholder fallback.
 - Filters: category, rating range, difficulty, Has Dojo Video, ChessDojo Program Books; sorts: highest rated / most reviewed / beginner friendly / A–Z. Search by title/author.
 - **ChessDojo Program Books**: `/program-books` page, program badges on cards/detail, program-assignment section (ranges/categories/notes) from the official list, homepage section.
-- **ChessDojo review videos** (33) with thumbnail + Watch button + duration.
-- **Amazon "Find on Amazon"** only for the 17 books with a verified affiliate URL; no public search fallback.
+- **ChessDojo review videos** (53 books / 51 unique videos) with thumbnail + Watch button + duration.
+- **Amazon "Find on Amazon"** only for the 96 books with a verified affiliate URL; no public search fallback.
 - **Discord auth** + **auth-gated reviews** (one per book, editable) + community review display.
 - Per-book study guidance: About, Before you read this, How to study this book, Common mistake, Dojo take, Who should skip it, Book type tags, Dojo recommendation badges.
 - **Best next books** recommendations; homepage **Reading Paths**.
-- **Browse pages**: `/authors` (+ detail w/ curated bios), `/publishers` (+ detail), `/videos` (all 33 reviews w/ Watch/View buttons), `/ratings` (23 program ranges grouped by training area). Global search across title/author/publisher/category/topics/ranges/program tags/video titles.
+- **Browse pages**: `/authors` (+ detail w/ curated bios), `/publishers` (+ detail), `/videos` (all 53 reviewed books w/ Watch/View buttons), `/ratings` (23 program ranges grouped by training area). Global search across title/author/publisher/category/topics/ranges/program tags/video titles.
 - **Polish pass (2026-07-09)**: hero has a 3-cover featured shelf (lg+) + boxed stats; all homepage section headers share one `SectionHeader` (outline "View X →" CTAs; orange = primary actions only); `Breadcrumbs` component on book/author/publisher detail + program-books; `/library` has a publisher select + compact filter panel + "Try clearing one filter." empty state; program cards show per-range notes; `<html data-scroll-behavior="smooth">` (Next 16 requirement).
 - **Search/animations pass (2026-07-09)**: navbar search modal (⌕ / `/` key); fuzzy search core (`lib/search.ts`); removable active-filter chips; SearchBox has a clear ✕; subtle CSS-only page/modal/card motion inside `prefers-reduced-motion: no-preference`.
 - **Performance/accessibility pass (2026-07-10)**: `next/image` for local covers, author portraits, publisher logos, and YouTube thumbnails; 24-item library/author/program pagination and 12-item video pagination; lazy navbar search-index fetch with relevance ranking; catalog/detail caching with review invalidation; exact paired program filters; safe repeated-query normalization; skip link, focus-trapped search dialog, `aria-current`, filter pressed states, radio-group ratings, readable muted text, and hardened review validation.
-- **Author images** (`public/authors/`, credits in `prisma/authorimages.json`): downloaded by `scripts/fetch-author-images.ts` (Wikipedia lead images) + `scripts/fetch-author-images-commons.ts` (Commons file-search second pass) — clearly free licenses (PD/CC0/CC BY/CC BY-SA). **55/77 authors have one.** Four (Perelshteyn, Kavutskiy, Hellsten from chess.com profile photos with site-owner permission; Grabinsky from Commons PD as "Volodymyr Hrabinskyi") were added manually — the chess.com three record `license: "chess.com"` + source link; Hellsten's was cropped with `sharp` to remove a caption bar. The remaining 22 have NO photo on Wikipedia/Commons (pseudonyms Benedictine/CraftyRaf + non-notable authors; reasons per author in metadata-needed.md); `lib/authors.ts` builds `AUTHOR_IMAGES` from the JSON and exports `AUTHOR_IMAGE_CREDITS` (attribution link shown under the avatar on author detail) + `AUTHOR_IMAGE_REJECTED` (reasons in metadata-needed.md). The script throttles ~1s/request and honors Retry-After — Wikipedia 429s hard otherwise. Never add unverified images (user asked for Google Images; declined — copyright).
+- **Author images** (`public/authors/`, credits in `prisma/authorimages.json`): downloaded by `scripts/fetch-author-images.ts` (Wikipedia lead images) + `scripts/fetch-author-images-commons.ts` (Commons file-search second pass) — clearly free licenses (PD/CC0/CC BY/CC BY-SA). **59/84 authors have one.** Four (Perelshteyn, Kavutskiy, Hellsten from chess.com profile photos with site-owner permission; Grabinsky from Commons PD as "Volodymyr Hrabinskyi") were added manually — the chess.com three record `license: "chess.com"` + source link; Hellsten's was cropped with `sharp` to remove a caption bar. The remaining 25 have NO photo on Wikipedia/Commons (pseudonyms Benedictine/CraftyRaf + non-notable authors; reasons per author in docs/metadata-needed.md); `lib/authors.ts` builds `AUTHOR_IMAGES` from the JSON and exports `AUTHOR_IMAGE_CREDITS` (attribution link shown under the avatar on author detail) + `AUTHOR_IMAGE_REJECTED` (reasons in docs/metadata-needed.md). The script throttles ~1s/request and honors Retry-After — Wikipedia 429s hard otherwise. Never add unverified images (user asked for Google Images; declined — copyright).
 - **Local covers (final-dev pass, 2026-07-09)**: all covers are mirrored into `public/covers/` by `scripts/download-covers.ts` → `prisma/localcovers.json`; the seed prefers the local path (fast loads, no third-party latency). Re-run the script after changing `bookmeta.json`, then re-seed. Detail-page + hero covers load eager/high-priority; the rest lazy. **Chessable course covers** (Visualize 1, Common Chess Patterns, Endgame Studies 101, Mastering Time, It's About Time — 650×650 og:image from the course page) come from `scripts/fetch-chessable-covers.ts` (pinned course URLs).
-- **All 94 books now have covers (2026-07-09).** The last ~25 were filled from user-provided reference images: I matched each to its real source (Amazon **cover-by-ASIN** `m.media-amazon.com/images/P/{ASIN}.01._SCLZZZZZZZ_.jpg`; Chessable/Forward Chess og:image; publisher pages; **AbeBooks** `pictures.abebooks.com/isbn/{ISBN13}-us.jpg` for out-of-print titles like The Test of Time & The Best Move), verified it visually against the user's image, and mirrored it into `public/covers/` + `prisma/localcovers.json`. Cover source per book is in `prisma/bookmeta.json` `coverSource`. `coveraudit.json` / metadata-needed.md's cover section are now empty of gaps. Note: `excelling-at-combinational-play-2` is a duplicate of the single Aagaard title (no real vol.2) and reuses vol.1's cover.
+- **All 105 books now have covers.** The last ~25 were filled from user-provided reference images: I matched each to its real source (Amazon **cover-by-ASIN** `m.media-amazon.com/images/P/{ASIN}.01._SCLZZZZZZZ_.jpg`; Chessable/Forward Chess og:image; publisher pages; **AbeBooks** `pictures.abebooks.com/isbn/{ISBN13}-us.jpg` for out-of-print titles like The Test of Time & The Best Move), verified it visually against the user's image, and mirrored it into `public/covers/` + `prisma/localcovers.json`. Cover source per book is in `prisma/bookmeta.json` `coverSource`. `coveraudit.json` / docs/metadata-needed.md's cover section are now empty of gaps. Note: `excelling-at-combinational-play-2` is a duplicate of the single Aagaard title (no real vol.2) and reuses vol.1's cover.
 - **Evaluate Like a Grandmaster** is NOT Chessable — independently published (Perelshteyn & Solon), publisher "Independently Published" in manualMeta.
 - **Publisher logos**: Dover's was a blank grab — replaced with the real blue "DOVER" badge (40×40) from the store's favicon (`store.doverpublications.com`). 9/14 publisher logos now present.
 - **Publisher logos** (`public/publishers/`, map in `prisma/publisherlogos.json`): `scripts/fetch-publisher-logos.ts` pulls each publisher's icon/logo from its OWN official site (curated domain map; 8/14 succeeded — New in Chess/Everyman/Gambit/Russell/Elk&Ruby/Faber block bots → white-circle monogram fallback in `PublisherCard`). Publishers page: Top Publishers = centered logo cards (4-col), All Publishers = A–Z letter directory with inline search; "Has Amazon Link" filter was removed from /library per user request.
-- **Publisher fills**: ~24 previously-Unknown publishers filled in `manualMeta` (booksData.ts) — editor-verified standard editions only (Chessable courses, Russell/Gambit/Batsford classics, Pergamon's Test of Time, etc.); 12 books remain "Unknown" (tracked in metadata-needed.md). Do not guess the rest.
+- **Publisher fills**: ~24 previously-Unknown publishers filled in `manualMeta` (booksData.ts) — editor-verified standard editions only (Chessable courses, Russell/Gambit/Batsford classics, Pergamon's Test of Time, etc.); 7 books remain "Unknown" (tracked in docs/metadata-needed.md). Do not guess the rest.
 - **Animations (final)**: page fade, modal overlay/panel, image fade-in on load, staggered card-grid entrance (`.stagger` in globals.css, nth-child delays), navbar underline slide. Hover zoom on covers was tried and removed per user request. All motion inside `prefers-reduced-motion: no-preference`.
 - FAQ, Share buttons (X/FB/Reddit/LinkedIn/Telegram/Copy), CommunityCTA + SuggestBookCTA.
 - Official ChessDojo gi logo (navbar/hero/footer).
 - Responsive: navbar collapses to a hamburger below `lg` (1024px); verified no horizontal overflow at 375 / 768 / 1280.
-- Reports: `all-books.md`, `affiliate-links-needed.md`, `program-books-needed-review.md`.
+- Reports: `docs/all-books.md`, `docs/affiliate-links-needed.md`, `docs/program-books-needed-review.md`.
 - **Playlist completion + faceted library (2026-07-11)**: all 59 watchable playlist videos represented (see §4); 11 new books; 18 new affiliate links (35 total). `/library` rebuilt as a full faceted search: sidebar facet panel (desktop) / slide-over drawer (mobile, focus-trapped), 12 URL-synced filter groups with live counts, 9 sorts, grid/list/table views, active-filter chips, search suggestions, legacy-URL compatibility. Old `components/Filters.tsx` was removed in favor of `components/library/*`.
 
 ---
 
 ## 11. What still needs to be done / TODO
 
-- **4 low-res covers remain** (How to Calculate Chess Tactics 125px — worst; The Anand Files, The Best Move, Zurich 1953 ~250-290px). All Open Library's best available scans; Gambit's site was unreachable when checked (2026-07-09). Listed with possible sources in `metadata-needed.md` → Cover quality. Re-run `scripts/audit-covers.ts` after any cover change.
-- **Author portraits: 29 authors still lack a verified licensed photo** (incl. the 7 authors added 2026-07-11: Geller, Healy, Rensch, Zaitsev, Rooney, Shabazz, Taimanov). They render unique, explicitly illustrated DojoBooks avatars (not fabricated likenesses). Replace only with verified/licensed portraits and keep credits in `authorimages.json`; `scripts/fetch-author-images.ts` can be re-run for the new names.
-- **Publisher unknown for 7 / 105 books** (stored as `"Unknown"`, incl. new Dark Squares + Triple Exclam!!!) — verify and add to `manualMeta` in `booksData.ts` or `bookmeta.json`, then re-seed. Listed in `metadata-needed.md`.
+- **4 low-res covers remain** (How to Calculate Chess Tactics 125px — worst; The Anand Files, The Best Move, Zurich 1953 ~250-290px). All Open Library's best available scans; Gambit's site was unreachable when checked (2026-07-09). Listed with possible sources in `docs/metadata-needed.md` → Cover quality. Re-run `scripts/audit-covers.ts` after any cover change.
+- **Author portraits: 25 authors still lack a verified licensed photo** (incl. the 7 authors added 2026-07-11: Geller, Healy, Rensch, Zaitsev, Rooney, Shabazz, Taimanov). They render unique, explicitly illustrated DojoBooks avatars (not fabricated likenesses). Replace only with verified/licensed portraits and keep credits in `authorimages.json`; `scripts/fetch-author-images.ts` can be re-run for the new names.
+- **Publisher unknown for 7 / 105 books** (stored as `"Unknown"`, incl. new Dark Squares + Triple Exclam!!!) — verify and add to `manualMeta` in `booksData.ts` or `bookmeta.json`, then re-seed. Listed in `docs/metadata-needed.md`.
 - **Author bios**: ~31 curated one-liners exist in `AUTHOR_BIOS`; the rest show no bio (by design — don't invent). Extend as verified facts allow.
-- **Affiliate links: 9 / 105 still missing** real links. Source them (see `affiliate-links-needed.md` / `all-books.md`), add to `manualAffiliate` in `booksData.ts`, and run the safe catalog sync. Some videos had multiple Amazon links in the description → pick the right one manually (flagged in the report).
-- **Cover quality:** all 94 items have local covers; 4 are still low resolution (tracked in `metadata-needed.md`).
+- **Affiliate links: 9 / 105 still missing** real links. Source them (see `docs/affiliate-links-needed.md` / `docs/all-books.md`), add to `manualAffiliate` in `booksData.ts`, and run the safe catalog sync. Some videos had multiple Amazon links in the description → pick the right one manually (flagged in the report).
+- **Cover quality:** all 105 items have local covers; 4 are still low resolution (tracked in `docs/metadata-needed.md`).
 - **`needsProgramReview` items** (materialType `unknown`): verify exact edition/format — Common Chess Patterns, Endgame Studies 101 (Chessable courses), Excelling at Combinational Play 2, Calculation! (Shankland).
 - **Descriptions** for the 45 newly-added program books are original but brief — expand the marquee ones.
 - **Live Discord login** was never exercised against a real Discord OAuth app (needs real `AUTH_DISCORD_ID/SECRET`).
@@ -298,14 +300,14 @@ Below the grid: **Best next books** (BookCards) → **Community Reviews** (list 
 ## 12. Known bugs / limitations
 
 - **Guidance is derived, not stored** — don't look for `badges`/`prerequisites`/`studyMethod` in the DB; they're in `lib/bookGuidance.ts`. Same for **authors and publishers** — no Author/Publisher models; both are aggregated at render time from Book rows (`lib/authors.ts`, `lib/publishers.ts`). Author bios/images live in curated maps there.
-- **Publisher "Unknown"**: the seed stores the literal string `"Unknown"` when no publisher is verified (36/94 books). `/publishers` shows that bucket last as "Publisher not verified yet"; `metadata-needed.md` tracks them.
-- `.claude/launch.json` has a second config `dojobooks-dev-alt` (autoPort) for when another session holds port 3000 — OAuth callbacks still need the main port-3000 config.
+- **Publisher "Unknown"**: the seed stores the literal string `"Unknown"` when no publisher is verified (7/105 books). `/publishers` shows that bucket last as "Publisher not verified yet"; `docs/metadata-needed.md` tracks them.
+- Discord OAuth callbacks are registered against **port 3000**, so run the dev server there; a different port breaks sign-in until a matching redirect URL is added in the Discord Developer Portal.
 - **`materialType`/`needsProgramReview`** are set in the seed from the data-file field but are **not** currently surfaced in the UI.
 - **Program range order** relies on `PROGRAM_RANGES` in `programAssignments.ts`; `strengthRange` (the general level) is a different vocabulary (`STRENGTH_RANGES` in `constants.ts`) — don't conflate them.
 - **Dev migration workflow** historically did `rm -rf prisma/migrations` before `migrate dev` (so there's a single migration reflecting the whole schema). A clean setup (`migrate dev` → `db:seed`) works; a fresh clone needs `.env` created from `.env.example` first (a dev `AUTH_SECRET` must exist or `next build` / `auth()` errors).
 - **Preview screenshots were flaky** in the dev environment used (they time out or capture the top of the page); DOM/`eval` checks and `preview_resize` were reliable. Not a site bug.
 - Two Open-Library covers are edition-matched by title/author — a wrong edition is possible; add an `FC_OVERRIDE`/`MANUAL_COVERS` entry if you spot one.
-- `dojoVideoDuration` exists for the 33 attached videos; other video metadata (view counts etc.) is not fetched.
+- `dojoVideoDuration` exists for the 51 attached videos; other video metadata (view counts etc.) is not fetched.
 
 ---
 
@@ -325,7 +327,7 @@ npm run db:studio           # Prisma Studio
 # Data-prep (one-off; re-run after adding/editing books). Order matters:
 npx tsx scripts/fetch-covers.ts       # -> prisma/bookmeta.json   (needs internet)
 npx tsx scripts/fetch-videometa.ts    # -> prisma/videometa.json  (needs internet)
-npx tsx scripts/generate-reports.ts   # -> *.md reports
+npx tsx scripts/generate-reports.ts   # -> docs/*.md reports
 # then: npm run db:reset
 ```
 

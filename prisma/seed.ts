@@ -52,7 +52,7 @@ async function main() {
     const coverUrl = localcovers[slug] ?? meta?.cover ?? null;
     const forwardChessUrl = meta?.forwardChessUrl ?? null;
     // Unverified publishers get "Unknown" so publisher browsing covers every
-    // book; they're listed in metadata-needed.md until verified.
+    // book; they're listed in docs/metadata-needed.md until verified.
     const publisher = meta?.publisher ?? mm?.publisher ?? "Unknown";
     const pages = (meta?.pages || mm?.pages) ?? null;
     const year = meta?.year ?? mm?.year ?? null;

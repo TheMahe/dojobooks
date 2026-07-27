@@ -8,7 +8,7 @@ export const PUBLISHER_LOGOS: Record<string, string> =
 
 // Publisher browsing is derived at render time from the books table. Books
 // whose publisher we haven't verified yet are grouped under "Unknown" (the
-// seed also stores "Unknown" for them) and listed in metadata-needed.md.
+// seed also stores "Unknown" for them) and listed in docs/metadata-needed.md.
 
 export const UNKNOWN_PUBLISHER = "Unknown";
 

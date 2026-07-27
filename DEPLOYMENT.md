@@ -16,6 +16,18 @@ filesystem.
 The current Prisma schema uses SQLite. Run a single application replica while using
 SQLite. Migrate to PostgreSQL before horizontal scaling.
 
+> **The Dockerfile deliberately declares no `VOLUME` instructions.** The hosting
+> platform mounts `/data` and `/backups` itself; declaring them in the image broke
+> the build on the current host (Railway). If you re-add `VOLUME ["/data", "/backups"]`,
+> expect the deploy to fail. The directories are still created and chowned to the
+> `node` user in the image, which is all the application needs.
+
+If the platform is managed rather than Docker Compose based, the same requirements
+apply: build from this `Dockerfile`, attach two persistent volumes at `/data` and
+`/backups`, set every variable from `.env.production.example` in the platform's own
+environment settings, and let the container entrypoint (`npm run start:production`)
+run the environment check, migrations and catalog sync on boot.
+
 ## Required production configuration
 
 Copy `.env.production.example` to `.env.production` and replace every example value.

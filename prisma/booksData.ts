@@ -41,7 +41,7 @@ export const manualMeta: Record<
   "rewire-your-chess-brain": { publisher: "Everyman Chess", year: 2021, pages: 336 },
   // Publisher fills for books Forward Chess / Open Library didn't cover —
   // editor-verified standard editions only; anything uncertain stays out and
-  // is tracked in metadata-needed.md. Do not guess here.
+  // is tracked in docs/metadata-needed.md. Do not guess here.
   "chess-tactics-for-kids": { publisher: "Gambit Publications" },
   "how-to-beat-your-dad-at-chess": { publisher: "Gambit Publications" },
   "how-to-calculate-chess-tactics": { publisher: "Gambit Publications" },

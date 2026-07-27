@@ -1,0 +1,132 @@
+// DojoBooks — Prisma schema
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Book {
+  id            Int      @id @default(autoincrement())
+  title         String
+  slug          String   @unique
+  author        String
+  coverUrl      String?
+
+  category      String
+  strengthRange String
+  difficulty    String
+
+  description   String // About this book (multi-paragraph, \n\n separated)
+  teaches       String // What the book teaches
+  bestFor       String // Who the book is best for
+  whyDojo       String // Why read this book
+  howToStudy    String // How to study it
+  dojoTake      String // Short ChessDojo-style training note
+  whoShouldSkip String // Honest "who should skip it" guidance
+  topics        String // Main topics covered (comma-separated)
+
+  // Optional product metadata
+  publisher       String?
+  pages           Int?
+  year            Int?
+  format          String?
+  forwardChessUrl String?
+
+  amazonUrl     String? // Internal reference (search URL) — NOT shown publicly
+
+  // Public purchase CTA — only real affiliate links, never invented
+  affiliateUrl       String?
+  affiliateSource    String? // "video-description" | "manually-added" | "missing"
+  needsAffiliateLink Boolean @default(false)
+
+  // ChessDojo training program assignment (source: official program list)
+  isProgramBook      Boolean @default(false)
+  programRatingRanges String? // JSON string[]
+  programCategories   String? // JSON string[]
+  programNotes        String? // JSON string[] ("range: note")
+  programSource       String?
+  needsProgramReview  Boolean @default(false)
+  materialType        String  @default("book") // book | course | chessable | article | unknown
+
+  // ChessDojo "Book Reviews" video (only set when a video clearly matches)
+  dojoVideoTitle        String?
+  dojoVideoUrl          String?
+  dojoVideoThumbnailUrl String?
+  dojoVideoDuration     String?
+  dojoVideoChannel      String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  reviews Review[]
+}
+
+model Review {
+  id        Int      @id @default(autoincrement())
+  bookId    Int
+  book      Book     @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rating    Int
+  text      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // One review per user per book.
+  @@unique([bookId, userId])
+  @@index([bookId])
+}
+
+// ─────────────────────────── Auth.js (NextAuth) ───────────────────────────
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String?   @unique
+  emailVerified DateTime?
+  image         String?
+  accounts      Account[]
+  sessions      Session[]
+  reviews       Review[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@unique([identifier, token])
+}

@@ -1,0 +1,385 @@
+{
+  "images": {
+    "alex-yermolinsky": {
+      "file": "alex-yermolinsky.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "© James F. Perry",
+      "source": "https://commons.wikimedia.org/wiki/File:Yermo0301_040.jpg"
+    },
+    "alexander-alekhine": {
+      "file": "alexander-alekhine.jpg",
+      "license": "Public domain",
+      "artist": "George Grantham Bain Collection (Library of Congress)",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Alekhine_01.jpg"
+    },
+    "alexei-shirov": {
+      "file": "alexei-shirov.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Stefan64",
+      "source": "https://commons.wikimedia.org/wiki/File:AShirov10.jpg"
+    },
+    "anatoly-karpov": {
+      "file": "anatoly-karpov.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Veni Markovski | Вени Марковски",
+      "source": "https://commons.wikimedia.org/wiki/File:Anatoly_Karpov_2017_april.jpg"
+    },
+    "andrei-volokitin": {
+      "file": "andrei-volokitin.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Andreas Kontokanis from Piraeus, Greece",
+      "source": "https://commons.wikimedia.org/wiki/File:Volokitin_Andrei_(29957897030)_(cropped).jpg"
+    },
+    "aron-nimzowitsch": {
+      "file": "aron-nimzowitsch.jpg",
+      "license": "Public domain",
+      "artist": "Not mentioned",
+      "source": "https://commons.wikimedia.org/wiki/File:Aron_Nimzowitsch.jpg"
+    },
+    "axel-smith": {
+      "file": "axel-smith.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Kungsgambit",
+      "source": "https://commons.wikimedia.org/wiki/File:Axel_Smith.jpg"
+    },
+    "bobby-fischer": {
+      "file": "bobby-fischer.jpg",
+      "license": "CC0",
+      "artist": "Bert Verhoeff for Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg"
+    },
+    "boris-gelfand": {
+      "file": "boris-gelfand.jpg",
+      "license": "CC0",
+      "artist": "TheBoburshokh",
+      "source": "https://commons.wikimedia.org/wiki/File:Boris_Gelfand_in_2026.jpg"
+    },
+    "david-bronstein": {
+      "file": "david-bronstein.jpg",
+      "license": "CC0",
+      "artist": "Joop van Bilsen / Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Bronstein_in_1954.jpg"
+    },
+    "david-navara": {
+      "file": "david-navara.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Stefan64",
+      "source": "https://commons.wikimedia.org/wiki/File:DavidNavara23.jpg"
+    },
+    "david-smerdon": {
+      "file": "david-smerdon.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Andreas Kontokanis from Piraeus, Greece",
+      "source": "https://commons.wikimedia.org/wiki/File:Smerdon_David_(29002963974)_(cropped2).jpg"
+    },
+    "garry-kasparov": {
+      "file": "garry-kasparov.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Fryta 73 from Strzegom",
+      "source": "https://commons.wikimedia.org/wiki/File:Garri_Kasparow_(18776605665)_(cropped)_2.jpg"
+    },
+    "hans-tikkanen": {
+      "file": "hans-tikkanen.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Kungsgambit",
+      "source": "https://commons.wikimedia.org/wiki/File:HansTikkanen.jpg"
+    },
+    "irving-chernev": {
+      "file": "irving-chernev.jpg",
+      "license": "Public domain",
+      "artist": "Unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Irving_Chernev.jpg"
+    },
+    "jacob-aagaard": {
+      "file": "jacob-aagaard.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Sean Groundwater (herr_flickr)",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacob_Aagaard.jpg"
+    },
+    "jan-markos": {
+      "file": "jan-markos.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Jindřich Nosek (NoJin)",
+      "source": "https://commons.wikimedia.org/wiki/File:J%C3%A1n_Marko%C5%A1_(2026).jpg"
+    },
+    "jeremy-silman": {
+      "file": "jeremy-silman.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "© James F. Perry",
+      "source": "https://commons.wikimedia.org/wiki/File:Silman0201_020.jpg"
+    },
+    "jesse-kraai": {
+      "file": "jesse-kraai.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Macauley Peterson (www.macauleypeterson.com)",
+      "source": "https://commons.wikimedia.org/wiki/File:Jesse_Kraai_2011_(cropped).jpg"
+    },
+    "jesus-de-la-villa": {
+      "file": "jesus-de-la-villa.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Federació d'Escacs Valls d'Andorra",
+      "source": "https://commons.wikimedia.org/wiki/File:Jesus_Maria_de_la_Villa_Garcia.jpg"
+    },
+    "john-donaldson": {
+      "file": "john-donaldson.jpg",
+      "license": "CC BY 2.5",
+      "artist": "Unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:John_best_(Holly)TURIN1~2.jpg"
+    },
+    "john-nunn": {
+      "file": "john-nunn.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "JohnNunn10.jpg: Stefan64 derivative work: Brittle heaven (talk)",
+      "source": "https://commons.wikimedia.org/wiki/File:JohnNunn10_(A).jpg"
+    },
+    "john-shaw": {
+      "file": "john-shaw.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Brittle heaven",
+      "source": "https://commons.wikimedia.org/wiki/File:Shaw_rd6_4thEUIO.JPG"
+    },
+    "john-watson": {
+      "file": "john-watson.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "© James F. Perry",
+      "source": "https://commons.wikimedia.org/wiki/File:JohnWatson0301_057.jpg"
+    },
+    "jonathan-rowson": {
+      "file": "jonathan-rowson.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Frank Hoppe",
+      "source": "https://commons.wikimedia.org/wiki/File:Rowson_jonathan_20081120_olympiade_dresden.jpg"
+    },
+    "laszlo-polgar": {
+      "file": "laszlo-polgar.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Fortepan adományozó URBÁN TAMÁS",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_Polg%C3%A1r_in_1989.jpg"
+    },
+    "lev-psakhis": {
+      "file": "lev-psakhis.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Gennadiy Titkov",
+      "source": "https://commons.wikimedia.org/wiki/File:Psakhis_Lev.jpg"
+    },
+    "mark-dvoretsky": {
+      "file": "mark-dvoretsky.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Andreas Kontokanis",
+      "source": "https://commons.wikimedia.org/wiki/File:Dvoretsky_Mark.jpg"
+    },
+    "mauricio-flores-rios": {
+      "file": "mauricio-flores-rios.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Luciana Morales from Texas, United States",
+      "source": "https://commons.wikimedia.org/wiki/File:Mauricio_Flores_Rios.jpg"
+    },
+    "michael-adams": {
+      "file": "michael-adams.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Paul Meyer-Dunker",
+      "source": "https://commons.wikimedia.org/wiki/File:Adams_in_2023,_Dortmund.jpg"
+    },
+    "michael-stean": {
+      "file": "michael-stean.jpg",
+      "license": "CC BY-SA 3.0 nl",
+      "artist": "Bert Verhoeff for Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Stean_(1978).jpg"
+    },
+    "mikhail-tal": {
+      "file": "mikhail-tal.jpg",
+      "license": "CC BY-SA 3.0 nl",
+      "artist": "Harry Pot for Anefo ]]",
+      "source": "https://commons.wikimedia.org/wiki/File:Mikhail_Tal_1962.jpg"
+    },
+    "murray-chandler": {
+      "file": "murray-chandler.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Frank Hoppe",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandler_murray_20081120_olympiade_dresden.jpg"
+    },
+    "mykhaylo-oleksiyenko": {
+      "file": "mykhaylo-oleksiyenko.jpg",
+      "license": "Public domain",
+      "artist": "Nata",
+      "source": "https://commons.wikimedia.org/wiki/File:Oleksienko_M.jpg"
+    },
+    "nick-de-firmian": {
+      "file": "nick-de-firmian.jpg",
+      "license": "CC BY 3.0",
+      "artist": "GFHund",
+      "source": "https://commons.wikimedia.org/wiki/File:Nick_de_Firmian_1986_Dubai.jpg"
+    },
+    "richard-reti": {
+      "file": "richard-reti.jpg",
+      "license": "Public domain",
+      "artist": "Unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:RichardReti.jpg"
+    },
+    "romain-edouard": {
+      "file": "romain-edouard.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Barnos",
+      "source": "https://commons.wikimedia.org/wiki/File:Edouard2018.jpg"
+    },
+    "sam-shankland": {
+      "file": "sam-shankland.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Stefan64",
+      "source": "https://commons.wikimedia.org/wiki/File:SamShankland23c.jpg"
+    },
+    "susan-polgar": {
+      "file": "susan-polgar.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ababinid",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%80%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%90%D0%BD%D0%BD%D0%B5_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D1%83%D0%BA_%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%88%D0%B0%D1%85%D0%BC%D0%B0%D1%82%D0%BD%D0%BE%D0%B3%D0%BE0_%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0_%C2%AB%D0%9A%D0%B0%D0%B8%D1%81%D1%81%D0%B0%C2%BB_(cropped).jpg"
+    },
+    "svetozar-gligoric": {
+      "file": "svetozar-gligoric.jpg",
+      "license": "CC BY-SA 3.0 nl",
+      "artist": "Eric Koch for Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Svetozar_Gligori%C4%87_1966.jpg"
+    },
+    "valeri-beim": {
+      "file": "valeri-beim.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "GFHund",
+      "source": "https://commons.wikimedia.org/wiki/File:DBMM_2004_Godesberg.jpg"
+    },
+    "vasily-smyslov": {
+      "file": "vasily-smyslov.jpg",
+      "license": "CC0",
+      "artist": "Koen Suyk / Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Interpolisschaaktoernooi_Tilburg_1819_Smyslov_aan_zet,_Bestanddeelnr_929-3630.jpg"
+    },
+    "viktor-korchnoi": {
+      "file": "viktor-korchnoi.jpg",
+      "license": "CC0",
+      "artist": "Bart Molendijk / Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Max_Euwe_Schaakvierkamp_in_Amsterdam_Kortsjnoj_(close),_Bestanddeelnr_933-9735_(cropped).jpg"
+    },
+    "vladimir-kramnik": {
+      "file": "vladimir-kramnik.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Vladimir Barskij",
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Kramnik_2,_Candidates_Tournament_2018.jpg"
+    },
+    "vlastimil-hort": {
+      "file": "vlastimil-hort.jpg",
+      "license": "CC0",
+      "artist": "Hans van Dijk for Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Tijdens_de_laatste_ronde_Hort_die_samen_met_Sax_1e_werd,_Bestanddeelnr_930-3774.jpg"
+    },
+    "vlastimil-jansa": {
+      "file": "vlastimil-jansa.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Stefan64",
+      "source": "https://commons.wikimedia.org/wiki/File:Vlastimil_Jansa.jpg"
+    },
+    "yasser-seirawan": {
+      "file": "yasser-seirawan.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "© James F. Perry",
+      "source": "https://commons.wikimedia.org/wiki/File:Seirawan0301_137.jpg"
+    },
+    "yuri-averbakh": {
+      "file": "yuri-averbakh.jpg",
+      "license": "CC0",
+      "artist": "Eric Koch for Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuriy_Averbakh_1963.jpg"
+    },
+    "peter-giannatos": {
+      "file": "peter-giannatos.jpg",
+      "license": "CC BY 4.0",
+      "artist": "ChessKelly",
+      "source": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_and_Peter_Giannatos_-_Naroditsky_Memorial_Rapid_and_Blitz_2026.jpg"
+    },
+    "konstantin-chernyshov": {
+      "file": "konstantin-chernyshov.jpg",
+      "license": "Public domain",
+      "artist": "Wind87",
+      "source": "https://commons.wikimedia.org/wiki/File:Konstantin_Chernyshov_2010.JPG"
+    },
+    "grigory-levenfish": {
+      "file": "grigory-levenfish.jpg",
+      "license": "Public domain",
+      "artist": "Unknown author",
+      "source": "https://commons.wikimedia.org/wiki/File:Grigory_Levenfish.jpg"
+    },
+    "eugene-perelshteyn": {
+      "file": "eugene-perelshteyn.jpg",
+      "license": "chess.com",
+      "artist": "Chess.com",
+      "source": "https://www.chess.com/players/eugene-perelshteyn"
+    },
+    "kostya-kavutskiy": {
+      "file": "kostya-kavutskiy.jpg",
+      "license": "chess.com",
+      "artist": "Maya Nelson / Chess.com",
+      "source": "https://www.chess.com/players/kostya-kavutskiy"
+    },
+    "johan-hellsten": {
+      "file": "johan-hellsten.jpg",
+      "license": "chess.com",
+      "artist": "Chess.com",
+      "source": "https://www.chess.com/players/johan-hellsten"
+    },
+    "vladimir-grabinsky": {
+      "file": "vladimir-grabinsky.jpg",
+      "license": "Public domain",
+      "artist": "chessfootball",
+      "source": "https://commons.wikimedia.org/wiki/File:Volodymyr_Hrabinskyi.jpg"
+    },
+    "efim-geller": {
+      "file": "efim-geller.jpg",
+      "license": "CC0",
+      "artist": "Suyk, Koen / Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Efim_Geller_1977b.jpg"
+    },
+    "mark-taimanov": {
+      "file": "mark-taimanov.jpg",
+      "license": "CC0",
+      "artist": "Rob Mieremet / Anefo",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoogovens_Schaaktoernooi.,_Bestanddeelnr_923-1804.jpg"
+    },
+    "sally-rooney": {
+      "file": "sally-rooney.png",
+      "license": "CC BY 4.0",
+      "artist": "Frank Barat",
+      "source": "https://commons.wikimedia.org/wiki/File:Sally_Rooney_(cropped).png"
+    },
+    "danny-rensch": {
+      "file": "danny-rensch.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "MIT Sloan School",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Rensch_speaking_at_the_2022_MIT_Sloan_Sports_Analytics_Conference_(cropped)_(cropped).jpg"
+    }
+  },
+  "rejected": {
+    "cyrus-lakdawala": "no clearly-matching photo on Wikimedia Commons",
+    "vladimir-vukovic": "no clearly-matching photo on Wikimedia Commons",
+    "willy-hendriks": "no clearly-matching photo on Wikimedia Commons",
+    "franco-masetti": "no clearly-matching photo on Wikimedia Commons",
+    "roberto-messa": "no clearly-matching photo on Wikimedia Commons",
+    "frank-erwich": "no clearly-matching photo on Wikimedia Commons",
+    "ray-cheng": "no clearly-matching photo on Wikimedia Commons",
+    "ben-johnson": "no clearly-matching photo on Wikimedia Commons",
+    "emmanuel-bricard": "no clearly-matching photo on Wikimedia Commons",
+    "philip-hurtado": "no clearly-matching photo on Wikimedia Commons",
+    "martin-weteschnik": "no clearly-matching photo on Wikimedia Commons",
+    "ger-van-perlo": "no clearly-matching photo on Wikimedia Commons",
+    "michiel-abeln": "no clearly-matching photo on Wikimedia Commons",
+    "alexander-nikitin": "no clearly-matching photo on Wikimedia Commons",
+    "frisco-del-rosario": "no clearly-matching photo on Wikimedia Commons",
+    "benedictine": "pseudonymous author — no public photo exists",
+    "craftyraf": "pseudonymous author — no public photo exists",
+    "valeri-bronznik": "no clearly-matching photo on Wikimedia Commons",
+    "anatoli-terekhin": "no clearly-matching photo on Wikimedia Commons",
+    "charles-hertan": "no clearly-matching photo on Wikimedia Commons",
+    "mikhail-shereshevsky": "no clearly-matching photo on Wikimedia Commons",
+    "paata-gaprindashvili": "no clearly-matching photo on Wikimedia Commons",
+    "igor-zaitsev": "Wikipedia article exists but has no lead image",
+    "daaim-shabazz": "no English Wikipedia article",
+    "john-healy": "Wikipedia article exists but has no lead image"
+  }
+}

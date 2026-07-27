@@ -1,0 +1,947 @@
+[
+  {
+    "slug": "100-endgames-you-must-know",
+    "url": "https://covers.openlibrary.org/b/id/13162443-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 362,
+    "height": 500,
+    "bytes": 31222
+  },
+  {
+    "slug": "100-tactical-patterns-you-must-know",
+    "url": "https://forwardchess.com/storage/products/100-tactical-patterns-you-must-know-1719309308.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 73656
+  },
+  {
+    "slug": "1001-chess-exercises-for-advanced-club-players",
+    "url": "https://forwardchess.com/storage/products/1001-chess-exercises-for-advanced-club-players-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 67942
+  },
+  {
+    "slug": "1001-chess-exercises-for-beginners",
+    "url": "https://forwardchess.com/storage/products/1001-chess-exercises-for-beginners-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 69279
+  },
+  {
+    "slug": "1001-chess-exercises-for-club-players",
+    "url": "https://forwardchess.com/storage/products/1001-chess-exercises-for-club-players-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 66984
+  },
+  {
+    "slug": "advanced-chess-tactics",
+    "url": "https://forwardchess.com/storage/products/advanced-chess-tactics-2nd-edition-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 51527
+  },
+  {
+    "slug": "alekhines-best-games",
+    "url": "https://covers.openlibrary.org/b/id/14438898-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 309,
+    "height": 500,
+    "bytes": 27483
+  },
+  {
+    "slug": "attacking-the-strongpoint",
+    "url": "https://m.media-amazon.com/images/P/1949859134.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 21682
+  },
+  {
+    "slug": "bobby-fischer-and-his-world",
+    "url": "https://chess.co.uk/cdn/shop/products/bobby-fischer-and-his-world_1024x.jpg?v=1607972875",
+    "source": "manual",
+    "ok": true,
+    "width": 700,
+    "height": 1000,
+    "bytes": 104397
+  },
+  {
+    "slug": "bobby-fischer-teaches-chess",
+    "url": "https://covers.openlibrary.org/b/id/7376530-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 303,
+    "height": 499,
+    "bytes": 37896
+  },
+  {
+    "slug": "calculation",
+    "url": "https://m.media-amazon.com/images/P/1784831883.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 355,
+    "height": 500,
+    "bytes": 20484
+  },
+  {
+    "slug": "capablancas-best-endings",
+    "url": "https://covers.openlibrary.org/b/id/14831249-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 316,
+    "height": 500,
+    "bytes": 48302
+  },
+  {
+    "slug": "checkmate-patterns-manual",
+    "url": "https://forwardchess.com/storage/products/the-checkmate-patterns-manual-1765275352.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 99654
+  },
+  {
+    "slug": "chess-5334-problems-combinations-games",
+    "url": "https://m.media-amazon.com/images/P/1884822312.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 334,
+    "height": 500,
+    "bytes": 35048
+  },
+  {
+    "slug": "chess-calculation-training",
+    "url": "https://m.media-amazon.com/images/P/9492510030.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 361,
+    "height": 500,
+    "bytes": 34569
+  },
+  {
+    "slug": "chess-duels",
+    "url": "https://covers.openlibrary.org/b/id/9199903-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 331,
+    "height": 500,
+    "bytes": 54574
+  },
+  {
+    "slug": "chess-structures-a-grandmaster-guide",
+    "url": "https://forwardchess.com/storage/products/chess-structures-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 160711
+  },
+  {
+    "slug": "chess-tactics-for-advanced-players",
+    "url": "https://m.media-amazon.com/images/P/4871875083.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 313,
+    "height": 500,
+    "bytes": 13875
+  },
+  {
+    "slug": "chess-tactics-for-kids",
+    "url": "https://m.media-amazon.com/images/P/1901983994.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 366,
+    "height": 500,
+    "bytes": 25885
+  },
+  {
+    "slug": "chess-tactics-from-scratch",
+    "url": "https://forwardchess.com/storage/products/chess-tactics-from-scratch-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 144202
+  },
+  {
+    "slug": "coaching-kasparov-volume-ii-the-assassin",
+    "url": "https://m.media-amazon.com/images/P/5604176990.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 33087
+  },
+  {
+    "slug": "coaching-kasparov-year-by-year-and-move-by-move",
+    "url": "https://forwardchess.com/storage/products/coaching-kasparov-volume-i-the-whizz-kid-1973-1981-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 75132
+  },
+  {
+    "slug": "cognitive-chess",
+    "url": "https://covers.openlibrary.org/b/id/13227288-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 69030
+  },
+  {
+    "slug": "common-chess-patterns",
+    "url": "https://www.chessable.com/img/books/133481669386693.png",
+    "source": "chessable",
+    "ok": true,
+    "width": 650,
+    "height": 650,
+    "bytes": 70669
+  },
+  {
+    "slug": "dark-squares",
+    "url": "https://m.media-amazon.com/images/P/1541703286.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 323,
+    "height": 500,
+    "bytes": 35981
+  },
+  {
+    "slug": "dvoretskys-endgame-manual",
+    "url": "https://forwardchess.com/storage/products/dvoretskys-endgame-manual-1760490620.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 62416
+  },
+  {
+    "slug": "endgame-strategy",
+    "url": "https://forwardchess.com/storage/products/endgame-strategy-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 59187
+  },
+  {
+    "slug": "endgame-studies-101",
+    "url": "https://www.chessable.com/img/books/814721668526215.png",
+    "source": "chessable",
+    "ok": true,
+    "width": 650,
+    "height": 650,
+    "bytes": 104915
+  },
+  {
+    "slug": "endgame-virtuoso",
+    "url": "https://covers.openlibrary.org/b/id/2056903-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 324,
+    "height": 475,
+    "bytes": 24600
+  },
+  {
+    "slug": "endgame-virtuoso-anatoly-karpov",
+    "url": "https://forwardchess.com/storage/products/endgame-virtuoso-anatoly-karpov-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 69007
+  },
+  {
+    "slug": "evaluate-like-a-grandmaster",
+    "url": "https://m.media-amazon.com/images/P/B0BHNF5CWB.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 348,
+    "height": 500,
+    "bytes": 18544
+  },
+  {
+    "slug": "everyones-first-chess-workbook",
+    "url": "https://forwardchess.com/storage/products/everyones-first-chess-workbook-1771595082.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 92386
+  },
+  {
+    "slug": "evgeny-vasiukov-chess-champion-of-moscow",
+    "url": "https://m.media-amazon.com/images/P/5604176907.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 29800
+  },
+  {
+    "slug": "excelling-at-combinational-play",
+    "url": "https://forwardchess.com/storage/products/excelling-at-combinational-play-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 57211
+  },
+  {
+    "slug": "excelling-at-combinational-play-2",
+    "url": "https://forwardchess.com/storage/products/excelling-at-combinational-play-1684150606.jpeg",
+    "source": "everyman (vol.1 art — no separate vol.2 exists)",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 57211
+  },
+  {
+    "slug": "fire-on-board",
+    "url": "https://covers.openlibrary.org/b/id/909557-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 337,
+    "height": 500,
+    "bytes": 25131
+  },
+  {
+    "slug": "first-book-of-morphy",
+    "url": "https://covers.openlibrary.org/b/id/1769091-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 39463
+  },
+  {
+    "slug": "forcing-chess-moves",
+    "url": "https://forwardchess.com/storage/products/forcing-chess-moves-1684150605.jpg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 325,
+    "height": 450,
+    "bytes": 44162
+  },
+  {
+    "slug": "grandmaster-preparation-calculation",
+    "url": "https://forwardchess.com/storage/products/grandmaster-preparation-calculation-1684150606.jpg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 319,
+    "height": 450,
+    "bytes": 607126
+  },
+  {
+    "slug": "how-to-beat-your-dad-at-chess",
+    "url": "https://m.media-amazon.com/images/P/1901983056.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 380,
+    "height": 500,
+    "bytes": 44473
+  },
+  {
+    "slug": "how-to-calculate-chess-tactics",
+    "url": "https://covers.openlibrary.org/b/id/2110936-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 125,
+    "height": 180,
+    "bytes": 4375
+  },
+  {
+    "slug": "how-to-reassess-your-chess",
+    "url": "https://m.media-amazon.com/images/P/1890085138.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 340,
+    "height": 500,
+    "bytes": 30195
+  },
+  {
+    "slug": "i-play-against-pieces",
+    "url": "https://covers.openlibrary.org/b/id/451426-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 303,
+    "height": 475,
+    "bytes": 25270
+  },
+  {
+    "slug": "i-was-a-victim-of-bobby-fischer",
+    "url": "https://forwardchess.com/storage/products/i-was-a-victim-of-bobby-fischer-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 61528
+  },
+  {
+    "slug": "imagination-in-chess",
+    "url": "https://covers.openlibrary.org/b/id/1348495-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 304,
+    "height": 500,
+    "bytes": 13324
+  },
+  {
+    "slug": "intermezzo",
+    "url": "https://m.media-amazon.com/images/P/0374602638.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 326,
+    "height": 500,
+    "bytes": 30268
+  },
+  {
+    "slug": "its-about-time",
+    "url": "https://www.chessable.com/img/books/1949721697550765.png",
+    "source": "chessable",
+    "ok": true,
+    "width": 650,
+    "height": 650,
+    "bytes": 124873
+  },
+  {
+    "slug": "kramnik-my-life-games",
+    "url": "https://m.media-amazon.com/images/P/1857442709.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 330,
+    "height": 500,
+    "bytes": 14959
+  },
+  {
+    "slug": "learn-chess-the-right-way-book-3",
+    "url": "https://covers.openlibrary.org/b/id/11281913-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 348,
+    "height": 500,
+    "bytes": 66476
+  },
+  {
+    "slug": "logical-chess-move-by-move",
+    "url": "https://covers.openlibrary.org/b/id/10507880-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 324,
+    "height": 500,
+    "bytes": 23580
+  },
+  {
+    "slug": "mastering-chess-strategy",
+    "url": "https://forwardchess.com/storage/products/mastering-chess-strategy-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 82117
+  },
+  {
+    "slug": "mastering-endgame-strategy",
+    "url": "https://forwardchess.com/storage/products/mastering-endgame-strategy-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 51826
+  },
+  {
+    "slug": "mastering-time-in-chess",
+    "url": "https://www.chessable.com/img/books/2775701740397105.png",
+    "source": "chessable",
+    "ok": true,
+    "width": 650,
+    "height": 650,
+    "bytes": 116863
+  },
+  {
+    "slug": "modern-chess-openings",
+    "url": "https://covers.openlibrary.org/b/id/2648069-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 331,
+    "height": 500,
+    "bytes": 22556
+  },
+  {
+    "slug": "modern-ideas-in-chess",
+    "url": "https://m.media-amazon.com/images/P/1888690623.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 343,
+    "height": 500,
+    "bytes": 24811
+  },
+  {
+    "slug": "my-60-memorable-games",
+    "url": "https://covers.openlibrary.org/b/id/3364419-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 333,
+    "height": 500,
+    "bytes": 27669
+  },
+  {
+    "slug": "my-great-predecessors",
+    "url": "https://covers.openlibrary.org/b/id/909568-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 356,
+    "height": 500,
+    "bytes": 23321
+  },
+  {
+    "slug": "my-system",
+    "url": "https://forwardchess.com/storage/products/my-system-1684150606.jpg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 2010,
+    "height": 2965,
+    "bytes": 808706
+  },
+  {
+    "slug": "new-york-1924",
+    "url": "https://covers.openlibrary.org/b/id/9412851-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 329,
+    "height": 500,
+    "bytes": 30314
+  },
+  {
+    "slug": "perfect-your-chess",
+    "url": "https://covers.openlibrary.org/b/id/2110948-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 340,
+    "height": 500,
+    "bytes": 21318
+  },
+  {
+    "slug": "perpetual-chess-improvement",
+    "url": "https://forwardchess.com/storage/products/perpetual-chess-improvement-1698790070.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 121861
+  },
+  {
+    "slug": "positional-decision-making-in-chess",
+    "url": "https://forwardchess.com/storage/products/positional-decision-making-in-chess-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 73615
+  },
+  {
+    "slug": "positional-play",
+    "url": "https://covers.openlibrary.org/b/id/909504-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 313,
+    "height": 475,
+    "bytes": 20778
+  },
+  {
+    "slug": "practical-chess-exercises",
+    "url": "https://covers.openlibrary.org/b/id/1958898-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 323,
+    "height": 500,
+    "bytes": 26607
+  },
+  {
+    "slug": "practical-rook-endings",
+    "url": "https://covers.openlibrary.org/b/id/999382-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 340,
+    "height": 475,
+    "bytes": 42691
+  },
+  {
+    "slug": "pump-up-your-rating",
+    "url": "https://forwardchess.com/storage/products/pump-up-your-rating-1719947793.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 65672
+  },
+  {
+    "slug": "recognizing-your-opponents-resources",
+    "url": "https://m.media-amazon.com/images/P/194127000X.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 330,
+    "height": 500,
+    "bytes": 37810
+  },
+  {
+    "slug": "rewire-your-chess-brain",
+    "url": "https://chess4less.com/cdn/shop/products/rewire_20brain.jpg?v=1619022263",
+    "source": "manual",
+    "ok": true,
+    "width": 1063,
+    "height": 1500,
+    "bytes": 292762
+  },
+  {
+    "slug": "rook-endings",
+    "url": "https://covers.openlibrary.org/b/id/13823326-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 347,
+    "height": 500,
+    "bytes": 25361
+  },
+  {
+    "slug": "secrets-of-grandmaster-chess",
+    "url": "https://covers.openlibrary.org/b/id/9328303-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 303,
+    "height": 500,
+    "bytes": 41163
+  },
+  {
+    "slug": "secrets-of-modern-chess-strategy",
+    "url": "https://covers.openlibrary.org/b/id/13193378-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 344,
+    "height": 500,
+    "bytes": 36628
+  },
+  {
+    "slug": "silmans-complete-endgame-course",
+    "url": "https://m.media-amazon.com/images/P/1890085103.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 343,
+    "height": 500,
+    "bytes": 34194
+  },
+  {
+    "slug": "simple-chess",
+    "url": "https://forwardchess.com/storage/products/simple-chess-1728792268.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 95596
+  },
+  {
+    "slug": "strategic-chess-exercises",
+    "url": "https://forwardchess.com/storage/products/strategic-chess-exercises-1684150606.jpg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 362,
+    "height": 500,
+    "bytes": 40753
+  },
+  {
+    "slug": "tactical-play",
+    "url": "https://m.media-amazon.com/images/P/328300417X.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 424,
+    "height": 599,
+    "bytes": 41369
+  },
+  {
+    "slug": "tal-botvinnik-1960",
+    "url": "https://covers.openlibrary.org/b/id/13661436-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 331,
+    "height": 500,
+    "bytes": 44587
+  },
+  {
+    "slug": "technical-decision-making-in-chess",
+    "url": "https://forwardchess.com/storage/products/technical-decision-making-in-chess-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 87283
+  },
+  {
+    "slug": "techniques-of-positional-play",
+    "url": "https://forwardchess.com/storage/products/techniques-of-positional-play-1684150605.jpg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 325,
+    "height": 450,
+    "bytes": 31644
+  },
+  {
+    "slug": "the-amateurs-mind",
+    "url": "https://covers.openlibrary.org/b/id/938083-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 342,
+    "height": 500,
+    "bytes": 38917
+  },
+  {
+    "slug": "the-anand-files",
+    "url": "https://covers.openlibrary.org/b/id/12397185-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 282,
+    "height": 400,
+    "bytes": 18373
+  },
+  {
+    "slug": "the-application-of-chess-theory",
+    "url": "https://covers.openlibrary.org/b/id/9666097-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 336,
+    "height": 500,
+    "bytes": 56228
+  },
+  {
+    "slug": "the-art-of-attack-in-chess",
+    "url": "https://covers.openlibrary.org/b/id/909565-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 330,
+    "height": 475,
+    "bytes": 21669
+  },
+  {
+    "slug": "the-best-move",
+    "url": "https://pictures.abebooks.com/isbn/9780890580417-us.jpg",
+    "source": "abebooks",
+    "ok": true,
+    "width": 322,
+    "height": 500,
+    "bytes": 49930
+  },
+  {
+    "slug": "the-complete-chess-swindler",
+    "url": "https://forwardchess.com/storage/products/the-complete-chess-swindler-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 63912
+  },
+  {
+    "slug": "the-grass-arena",
+    "url": "https://m.media-amazon.com/images/P/0141189592.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 325,
+    "height": 500,
+    "bytes": 32454
+  },
+  {
+    "slug": "the-ink-war",
+    "url": "https://forwardchess.com/storage/products/the-ink-war-1684150607.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 131718
+  },
+  {
+    "slug": "the-life-and-games-of-mikhail-tal",
+    "url": "https://forwardchess.com/storage/products/the-life-and-games-of-mikhail-tal-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 192044
+  },
+  {
+    "slug": "the-most-instructive-games-of-chess-ever-played",
+    "url": "https://forwardchess.com/storage/products/the-most-instructive-games-of-chess-ever-played-1728792307.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 84899
+  },
+  {
+    "slug": "the-quality-chess-puzzle-book",
+    "url": "https://m.media-amazon.com/images/P/1906552126.01._SCLZZZZZZZ_.jpg",
+    "source": "amazon",
+    "ok": true,
+    "width": 351,
+    "height": 500,
+    "bytes": 40496
+  },
+  {
+    "slug": "the-road-to-chess-improvement",
+    "url": "https://covers.openlibrary.org/b/id/947665-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 329,
+    "height": 475,
+    "bytes": 32180
+  },
+  {
+    "slug": "the-secret-ingredient-to-winning-at-chess",
+    "url": "https://forwardchess.com/storage/products/the-secret-ingredient-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 39859
+  },
+  {
+    "slug": "the-seven-deadly-chess-sins",
+    "url": "https://covers.openlibrary.org/b/id/9046903-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 313,
+    "height": 475,
+    "bytes": 42317
+  },
+  {
+    "slug": "the-test-of-time",
+    "url": "https://pictures.abebooks.com/isbn/9780080340432-us.jpg",
+    "source": "abebooks",
+    "ok": true,
+    "width": 352,
+    "height": 500,
+    "bytes": 36746
+  },
+  {
+    "slug": "the-woodpecker-method",
+    "url": "https://forwardchess.com/storage/products/the-woodpecker-method-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 82179
+  },
+  {
+    "slug": "think-like-a-super-gm",
+    "url": "https://forwardchess.com/storage/products/think-like-a-super-gm-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 85711
+  },
+  {
+    "slug": "triple-exclam",
+    "url": "https://covers.openlibrary.org/b/id/11474409-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 350,
+    "height": 500,
+    "bytes": 28510
+  },
+  {
+    "slug": "turbo-charge-your-tactics-1",
+    "url": "https://forwardchess.com/storage/products/turbo-charge-your-tactics-1-1713268984.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 77675
+  },
+  {
+    "slug": "turbo-charge-your-tactics-2",
+    "url": "https://m.media-amazon.com/images/P/1784832049.01._SCLZZZZZZZ_.jpg",
+    "source": "manual",
+    "ok": true,
+    "width": 343,
+    "height": 500,
+    "bytes": 23535
+  },
+  {
+    "slug": "under-the-surface",
+    "url": "https://forwardchess.com/storage/products/under-the-surface-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 96397
+  },
+  {
+    "slug": "understanding-chess-move-by-move",
+    "url": "https://covers.openlibrary.org/b/id/947676-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 326,
+    "height": 475,
+    "bytes": 32055
+  },
+  {
+    "slug": "van-perlos-endgame-tactics",
+    "url": "https://forwardchess.com/storage/products/van-perlos-endgame-tactics-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 94339
+  },
+  {
+    "slug": "visualize-1",
+    "url": "https://www.chessable.com/img/books/256951680006636.png",
+    "source": "chessable",
+    "ok": true,
+    "width": 650,
+    "height": 650,
+    "bytes": 173171
+  },
+  {
+    "slug": "winning-chess-strategies",
+    "url": "https://forwardchess.com/storage/products/winning-chess-strategies-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 57274
+  },
+  {
+    "slug": "winning-chess-tactics",
+    "url": "https://forwardchess.com/storage/products/winning-chess-tactics-1684150606.jpeg",
+    "source": "forwardchess",
+    "ok": true,
+    "width": 724,
+    "height": 1000,
+    "bytes": 57251
+  },
+  {
+    "slug": "zurich-international-chess-tournament-1953",
+    "url": "https://covers.openlibrary.org/b/id/14731752-L.jpg",
+    "source": "openlibrary",
+    "ok": true,
+    "width": 251,
+    "height": 400,
+    "bytes": 26331
+  }
+]

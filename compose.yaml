@@ -1,0 +1,16 @@
+services:
+  dojobooks:
+    build:
+      context: .
+    env_file:
+      - .env.production
+    ports:
+      - "3000:3000"
+    volumes:
+      - dojobooks-data:/data
+      - dojobooks-backups:/backups
+    restart: unless-stopped
+
+volumes:
+  dojobooks-data:
+  dojobooks-backups:

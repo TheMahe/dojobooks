@@ -1,0 +1,574 @@
+{
+  "bobby-fischer-teaches-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/7376530-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "logical-chess-move-by-move": {
+    "cover": "https://covers.openlibrary.org/b/id/10507880-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "winning-chess-tactics": {
+    "cover": "https://forwardchess.com/storage/products/winning-chess-tactics-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/winning-chess-tactics",
+    "publisher": "Everyman Chess",
+    "pages": 240,
+    "year": 2020
+  },
+  "silmans-complete-endgame-course": {
+    "cover": "https://m.media-amazon.com/images/P/1890085103.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "how-to-reassess-your-chess": {
+    "cover": "https://m.media-amazon.com/images/P/1890085138.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "understanding-chess-move-by-move": {
+    "cover": "https://covers.openlibrary.org/b/id/947676-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "zurich-international-chess-tournament-1953": {
+    "cover": "https://covers.openlibrary.org/b/id/14731752-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "my-system": {
+    "cover": "https://forwardchess.com/storage/products/my-system-1684150606.jpg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/my-system",
+    "publisher": "Quality Chess",
+    "pages": 320,
+    "year": 2014
+  },
+  "grandmaster-preparation-calculation": {
+    "cover": "https://forwardchess.com/storage/products/grandmaster-preparation-calculation-1684150606.jpg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/grandmaster-preparation-calculation",
+    "publisher": "Quality Chess",
+    "pages": 304,
+    "year": 2017
+  },
+  "pump-up-your-rating": {
+    "cover": "https://forwardchess.com/storage/products/pump-up-your-rating-1719947793.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/pump-up-your-rating",
+    "publisher": "Quality Chess",
+    "pages": 432,
+    "year": 2013
+  },
+  "the-amateurs-mind": {
+    "cover": "https://covers.openlibrary.org/b/id/938083-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "100-endgames-you-must-know": {
+    "cover": "https://covers.openlibrary.org/b/id/13162443-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "1001-chess-exercises-for-beginners": {
+    "cover": "https://forwardchess.com/storage/products/1001-chess-exercises-for-beginners-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/1001-chess-exercises-for-beginners",
+    "publisher": "New in Chess",
+    "pages": 144,
+    "year": 2022
+  },
+  "1001-chess-exercises-for-club-players": {
+    "cover": "https://forwardchess.com/storage/products/1001-chess-exercises-for-club-players-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/1001-chess-exercises-for-club-players",
+    "publisher": "New in Chess",
+    "pages": 187,
+    "year": 2019
+  },
+  "dvoretskys-endgame-manual": {
+    "cover": "https://forwardchess.com/storage/products/dvoretskys-endgame-manual-1760490620.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/dvoretskys-endgame-manual",
+    "publisher": "Russell Enterprises",
+    "pages": 0,
+    "year": 2013
+  },
+  "the-woodpecker-method": {
+    "cover": "https://forwardchess.com/storage/products/the-woodpecker-method-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-woodpecker-method",
+    "publisher": "Quality Chess",
+    "pages": 390,
+    "year": 2018
+  },
+  "chess-structures-a-grandmaster-guide": {
+    "cover": "https://forwardchess.com/storage/products/chess-structures-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/chess-structures",
+    "publisher": "Quality Chess",
+    "pages": 464,
+    "year": 2015
+  },
+  "mastering-chess-strategy": {
+    "cover": "https://forwardchess.com/storage/products/mastering-chess-strategy-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/mastering-chess-strategy",
+    "publisher": "Everyman Chess",
+    "pages": 489,
+    "year": 2019
+  },
+  "practical-chess-exercises": {
+    "cover": "https://covers.openlibrary.org/b/id/1958898-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "secrets-of-modern-chess-strategy": {
+    "cover": "https://covers.openlibrary.org/b/id/13193378-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "modern-chess-openings": {
+    "cover": "https://covers.openlibrary.org/b/id/2648069-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "perfect-your-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/2110948-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "everyones-first-chess-workbook": {
+    "cover": "https://forwardchess.com/storage/products/everyones-first-chess-workbook-1771595082.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/everyones-first-chess-workbook",
+    "publisher": "New in Chess",
+    "pages": 344,
+    "year": 2021
+  },
+  "100-tactical-patterns-you-must-know": {
+    "cover": "https://forwardchess.com/storage/products/100-tactical-patterns-you-must-know-1719309308.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/100-tactical-patterns-you-must-know",
+    "publisher": "New in Chess",
+    "pages": 347,
+    "year": 2024
+  },
+  "my-60-memorable-games": {
+    "cover": "https://covers.openlibrary.org/b/id/3364419-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-secret-ingredient-to-winning-at-chess": {
+    "cover": "https://forwardchess.com/storage/products/the-secret-ingredient-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-secret-ingredient",
+    "publisher": "Quality Chess",
+    "pages": 224,
+    "year": 2021
+  },
+  "the-art-of-attack-in-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/909565-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "alekhines-best-games": {
+    "cover": "https://covers.openlibrary.org/b/id/14438898-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "endgame-virtuoso-anatoly-karpov": {
+    "cover": "https://forwardchess.com/storage/products/endgame-virtuoso-anatoly-karpov-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/endgame-virtuoso-anatoly-karpov",
+    "publisher": "New in Chess",
+    "pages": 358,
+    "year": 2016
+  },
+  "the-ink-war": {
+    "cover": "https://forwardchess.com/storage/products/the-ink-war-1684150607.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-ink-war",
+    "publisher": "New in Chess",
+    "pages": 468,
+    "year": 2022
+  },
+  "perpetual-chess-improvement": {
+    "cover": "https://forwardchess.com/storage/products/perpetual-chess-improvement-1698790070.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/perpetual-chess-improvement",
+    "publisher": "New in Chess",
+    "pages": 248,
+    "year": 2023
+  },
+  "strategic-chess-exercises": {
+    "cover": "https://forwardchess.com/storage/products/strategic-chess-exercises-1684150606.jpg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/strategic-chess-exercises",
+    "publisher": "New in Chess",
+    "pages": 298,
+    "year": 2018
+  },
+  "advanced-chess-tactics": {
+    "cover": "https://forwardchess.com/storage/products/advanced-chess-tactics-2nd-edition-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/advanced-chess-tactics2nd-edition",
+    "publisher": "Quality Chess",
+    "pages": 416,
+    "year": 2019
+  },
+  "positional-play": {
+    "cover": "https://covers.openlibrary.org/b/id/909504-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "think-like-a-super-gm": {
+    "cover": "https://forwardchess.com/storage/products/think-like-a-super-gm-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/think-like-a-super--g-m",
+    "publisher": "Quality Chess",
+    "pages": 464,
+    "year": 2022
+  },
+  "simple-chess": {
+    "cover": "https://forwardchess.com/storage/products/simple-chess-1728792268.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/simple-chess",
+    "publisher": "Dover Publications",
+    "pages": 177,
+    "year": 2024
+  },
+  "the-road-to-chess-improvement": {
+    "cover": "https://covers.openlibrary.org/b/id/947665-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "chess-tactics-from-scratch": {
+    "cover": "https://forwardchess.com/storage/products/chess-tactics-from-scratch-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/chess-tactics-from-scratch",
+    "publisher": "Quality Chess",
+    "pages": 344,
+    "year": 2014
+  },
+  "van-perlos-endgame-tactics": {
+    "cover": "https://forwardchess.com/storage/products/van-perlos-endgame-tactics-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/van-perlos-endgame-tactics",
+    "publisher": "New in Chess",
+    "pages": 608,
+    "year": 2020
+  },
+  "the-complete-chess-swindler": {
+    "cover": "https://forwardchess.com/storage/products/the-complete-chess-swindler-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-complete-chess-swindler",
+    "publisher": "New in Chess",
+    "pages": 362,
+    "year": 2020
+  },
+  "under-the-surface": {
+    "cover": "https://forwardchess.com/storage/products/under-the-surface-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/under-the-surface",
+    "publisher": "Quality Chess",
+    "pages": 288,
+    "year": 2018
+  },
+  "the-anand-files": {
+    "cover": "https://covers.openlibrary.org/b/id/12397185-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "technical-decision-making-in-chess": {
+    "cover": "https://forwardchess.com/storage/products/technical-decision-making-in-chess-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/technical-decision-making-in-chess",
+    "publisher": "Quality Chess",
+    "pages": 320,
+    "year": 2020
+  },
+  "rewire-your-chess-brain": {
+    "cover": "https://chess4less.com/cdn/shop/products/rewire_20brain.jpg?v=1619022263",
+    "coverSource": "manual"
+  },
+  "bobby-fischer-and-his-world": {
+    "cover": "https://chess.co.uk/cdn/shop/products/bobby-fischer-and-his-world_1024x.jpg?v=1607972875",
+    "coverSource": "manual"
+  },
+  "i-play-against-pieces": {
+    "cover": "https://covers.openlibrary.org/b/id/451426-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "chess-duels": {
+    "cover": "https://covers.openlibrary.org/b/id/9199903-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "practical-rook-endings": {
+    "cover": "https://covers.openlibrary.org/b/id/999382-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "coaching-kasparov-year-by-year-and-move-by-move": {
+    "cover": "https://forwardchess.com/storage/products/coaching-kasparov-volume-i-the-whizz-kid-1973-1981-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/coaching-kasparov-volume-i-the-whizz--kid1973-1981",
+    "publisher": "Elk and Ruby",
+    "pages": 199,
+    "year": 2019
+  },
+  "chess-5334-problems-combinations-games": {
+    "cover": "https://m.media-amazon.com/images/P/1884822312.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "chess-tactics-for-kids": {
+    "cover": "https://m.media-amazon.com/images/P/1901983994.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "how-to-beat-your-dad-at-chess": {
+    "cover": "https://m.media-amazon.com/images/P/1901983056.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "learn-chess-the-right-way-book-3": {
+    "cover": "https://covers.openlibrary.org/b/id/11281913-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "first-book-of-morphy": {
+    "cover": "https://covers.openlibrary.org/b/id/1769091-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-most-instructive-games-of-chess-ever-played": {
+    "cover": "https://forwardchess.com/storage/products/the-most-instructive-games-of-chess-ever-played-1728792307.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-most-instructive-games-of-chess-ever-played",
+    "publisher": "Dover Publications",
+    "pages": 288,
+    "year": 2024
+  },
+  "modern-ideas-in-chess": {
+    "cover": "https://m.media-amazon.com/images/P/1888690623.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "winning-chess-strategies": {
+    "cover": "https://forwardchess.com/storage/products/winning-chess-strategies-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/winning-chess-strategies",
+    "publisher": "Everyman Chess",
+    "pages": 256,
+    "year": 2020
+  },
+  "capablancas-best-endings": {
+    "cover": "https://covers.openlibrary.org/b/id/14831249-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "checkmate-patterns-manual": {
+    "cover": "https://forwardchess.com/storage/products/the-checkmate-patterns-manual-1765275352.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-checkmate-patterns-manual",
+    "publisher": "New in Chess",
+    "pages": 376,
+    "year": 2025
+  },
+  "techniques-of-positional-play": {
+    "cover": "https://forwardchess.com/storage/products/techniques-of-positional-play-1684150605.jpg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/techniques-of-positional-play",
+    "publisher": "New in Chess",
+    "pages": 254,
+    "year": 2014
+  },
+  "forcing-chess-moves": {
+    "cover": "https://forwardchess.com/storage/products/forcing-chess-moves-1684150605.jpg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/forcing-chess-moves",
+    "publisher": "New in Chess",
+    "pages": 320,
+    "year": 2014
+  },
+  "endgame-strategy": {
+    "cover": "https://forwardchess.com/storage/products/endgame-strategy-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/endgame-strategy",
+    "publisher": "New in Chess",
+    "pages": 367,
+    "year": 2022
+  },
+  "new-york-1924": {
+    "cover": "https://covers.openlibrary.org/b/id/9412851-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "tal-botvinnik-1960": {
+    "cover": "https://covers.openlibrary.org/b/id/13661436-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-seven-deadly-chess-sins": {
+    "cover": "https://covers.openlibrary.org/b/id/9046903-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "how-to-calculate-chess-tactics": {
+    "cover": "https://covers.openlibrary.org/b/id/2110936-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "chess-tactics-for-advanced-players": {
+    "cover": "https://m.media-amazon.com/images/P/4871875083.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "endgame-virtuoso": {
+    "cover": "https://covers.openlibrary.org/b/id/2056903-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-life-and-games-of-mikhail-tal": {
+    "cover": "https://forwardchess.com/storage/products/the-life-and-games-of-mikhail-tal-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/the-life-and-games-of-mikhail-tal",
+    "publisher": "Everyman Chess",
+    "pages": 496,
+    "year": 2021
+  },
+  "secrets-of-grandmaster-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/9328303-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "excelling-at-combinational-play": {
+    "cover": "https://forwardchess.com/storage/products/excelling-at-combinational-play-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/excelling-at-combinational-play",
+    "publisher": "Everyman Chess",
+    "pages": 240,
+    "year": 2020
+  },
+  "mastering-endgame-strategy": {
+    "cover": "https://forwardchess.com/storage/products/mastering-endgame-strategy-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/mastering-endgame-strategy",
+    "publisher": "Everyman Chess",
+    "pages": 540,
+    "year": 2019
+  },
+  "cognitive-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/13227288-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-best-move": {
+    "cover": "https://pictures.abebooks.com/isbn/9780890580417-us.jpg",
+    "coverSource": "abebooks"
+  },
+  "rook-endings": {
+    "cover": "https://covers.openlibrary.org/b/id/13823326-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "imagination-in-chess": {
+    "cover": "https://covers.openlibrary.org/b/id/1348495-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "fire-on-board": {
+    "cover": "https://covers.openlibrary.org/b/id/909557-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "kramnik-my-life-games": {
+    "cover": "https://m.media-amazon.com/images/P/1857442709.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "positional-decision-making-in-chess": {
+    "cover": "https://forwardchess.com/storage/products/positional-decision-making-in-chess-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/positional-decision-making-in-chess",
+    "publisher": "Quality Chess",
+    "pages": 288,
+    "year": 2015
+  },
+  "my-great-predecessors": {
+    "cover": "https://covers.openlibrary.org/b/id/909568-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "visualize-1": {
+    "cover": "https://www.chessable.com/img/books/256951680006636.png",
+    "coverSource": "chessable"
+  },
+  "common-chess-patterns": {
+    "cover": "https://www.chessable.com/img/books/133481669386693.png",
+    "coverSource": "chessable"
+  },
+  "endgame-studies-101": {
+    "cover": "https://www.chessable.com/img/books/814721668526215.png",
+    "coverSource": "chessable"
+  },
+  "evaluate-like-a-grandmaster": {
+    "cover": "https://m.media-amazon.com/images/P/B0BHNF5CWB.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "the-quality-chess-puzzle-book": {
+    "cover": "https://m.media-amazon.com/images/P/1906552126.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "mastering-time-in-chess": {
+    "cover": "https://www.chessable.com/img/books/2775701740397105.png",
+    "coverSource": "chessable"
+  },
+  "its-about-time": {
+    "cover": "https://www.chessable.com/img/books/1949721697550765.png",
+    "coverSource": "chessable"
+  },
+  "chess-calculation-training": {
+    "cover": "https://m.media-amazon.com/images/P/9492510030.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "excelling-at-combinational-play-2": {
+    "cover": "https://forwardchess.com/storage/products/excelling-at-combinational-play-1684150606.jpeg",
+    "coverSource": "everyman (vol.1 art — no separate vol.2 exists)"
+  },
+  "tactical-play": {
+    "cover": "https://m.media-amazon.com/images/P/328300417X.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "calculation": {
+    "cover": "https://m.media-amazon.com/images/P/1784831883.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "the-test-of-time": {
+    "cover": "https://pictures.abebooks.com/isbn/9780080340432-us.jpg",
+    "coverSource": "abebooks"
+  },
+  "recognizing-your-opponents-resources": {
+    "cover": "https://m.media-amazon.com/images/P/194127000X.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "amazon"
+  },
+  "turbo-charge-your-tactics-1": {
+    "cover": "https://forwardchess.com/storage/products/turbo-charge-your-tactics-1-1713268984.jpeg",
+    "coverSource": "forwardchess"
+  },
+  "1001-chess-exercises-for-advanced-club-players": {
+    "cover": "https://forwardchess.com/storage/products/1001-chess-exercises-for-advanced-club-players-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/1001-chess-exercises-for-advanced-club-players",
+    "publisher": "New in Chess",
+    "pages": 215,
+    "year": 2022
+  },
+  "the-application-of-chess-theory": {
+    "cover": "https://covers.openlibrary.org/b/id/9666097-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "the-grass-arena": {
+    "cover": "https://m.media-amazon.com/images/P/0141189592.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "dark-squares": {
+    "cover": "https://m.media-amazon.com/images/P/1541703286.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "turbo-charge-your-tactics-2": {
+    "cover": "https://m.media-amazon.com/images/P/1784832049.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "i-was-a-victim-of-bobby-fischer": {
+    "cover": "https://forwardchess.com/storage/products/i-was-a-victim-of-bobby-fischer-1684150606.jpeg",
+    "coverSource": "forwardchess",
+    "forwardChessUrl": "https://forwardchess.com/product/i-was-a-victim-of-bobby-fischer",
+    "publisher": "Quality Chess",
+    "pages": 248,
+    "year": 2021
+  },
+  "attacking-the-strongpoint": {
+    "cover": "https://m.media-amazon.com/images/P/1949859134.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "intermezzo": {
+    "cover": "https://m.media-amazon.com/images/P/0374602638.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "triple-exclam": {
+    "cover": "https://covers.openlibrary.org/b/id/11474409-L.jpg",
+    "coverSource": "openlibrary"
+  },
+  "evgeny-vasiukov-chess-champion-of-moscow": {
+    "cover": "https://m.media-amazon.com/images/P/5604176907.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  },
+  "coaching-kasparov-volume-ii-the-assassin": {
+    "cover": "https://m.media-amazon.com/images/P/5604176990.01._SCLZZZZZZZ_.jpg",
+    "coverSource": "manual"
+  }
+}
